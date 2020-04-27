@@ -1,42 +1,83 @@
-# Welcome
+# EMS30 - Embedded Systems 3
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
-## Wiki features
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2019-2020.**
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+## Cursushandleiding
 
-Go ahead and try:
+- [Cursushandleiding\_EMS30.pdf](Cursushandleiding/Cursushandleiding_EMS30.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_EMS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS30_ebook.pdf) om online te bekijken.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/ems30.git/wiki
-```
+## Benodigde software
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+De opdrachten kunnen dit jaar helaas niet in het lab worden  uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
-## Syntax highlighting
+## Presentaties week 1 t/m 4
 
+De in de lessen gegeven presentaties kun je hier vinden:
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+| Powerpoint            | Pdf                | Opmerkingen en verwijzingen |
+| --------------------- | -------------------- | --------- |
+| EMS30_week1_les1.pptx | EMS30_week1_les1.pdf |           |
+| EMS30_week1_les2.pptx | EMS30_week1_les2.pdf |           |
+| EMS30_week2_les1.pptx | EMS30_week2_les1.pdf |           |
+| EMS30_week2_les2.pptx | EMS30_week2_les2.pdf |           |
+| EMS30_week3_les1.pptx | EMS30_week3_les1.pdf |           |
+| EMS30_week3_les2.pptx | EMS30_week3_les2.pdf |           |
+|                       |                      | *In week 4 zijn er geen presentaties* |
 
-[Pygments]: http://pygments.org/
+## Opdrachten week 1 t/m 4
 
+Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf).
 
-Here's an example of some Python code:
+| Opdrachten                                                   | Onderwerp                                |
+| ------------------------------------------------------------ | ---------------------------------------- |
+| [Opdrachten_Week_1_Les_1.pdf](Opdrachten/Opdrachten_Week_1_Les_1.pdf) | Modules in C                             |
+| [Opdrachten_Week_1_Les_2.pdf](Opdrachten/Opdrachten_Week_1_Les_2.pdf) | Dynamisch geheugenallocatie              |
+| [Opdrachten_Week_2_Les_1.pdf](Opdrachten/Opdrachten_Week_2_Les_1.pdf) | Git                                      |
+| [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Unittesten                               |
+| [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
+| [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
+| [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf)          |                                          |
 
-```
-#!python
+## Informatie week 1 t/m 4
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) en [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home).
+- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf. In dit gratis boek kun je gedetailleerde informatie over C vinden.
+- Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: http://c-faq.com/.
+- Veel gedetailleerde informatie over C kun je ook vinden op: http://en.cppreference.com/w/c.
+- Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
+- Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
+- Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
+- Het testframework µUnit: https://nemequ.github.io/munit/.
+- Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
+- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki).
+- Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
+- De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
+- De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
+- Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
+- Interessante marktstudie op het gebied van Embedded Systems: [EETimes_Embedded_2019_Embedded_Markets_Study.pdf](Documenten/EETimes_Embedded_2019_Embedded_Markets_Study.pdf).
 
+## Studiemateriaal week 4 t/m 8
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+Harry Broeders. Dictaat Objectgeoriënteerd Programmeren in C++. 1ste ed.
+Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](https://bitbucket.org/HR_ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
 
+Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
+URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
 
-Have fun!
+## Presentaties week 4 t/m 8
+
+*... volgt nog ...*
+
+## Opdrachten week 4 t/m 8
+
+*... volgt nog ...*
+
+## Informatie week 4 t/m 8
+
+*... volgt nog ...*
+
