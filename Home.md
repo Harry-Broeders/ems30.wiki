@@ -21,12 +21,12 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 | Powerpoint            | Pdf                | Opmerkingen en verwijzingen |
 | --------------------- | -------------------- | --------- |
-| EMS30_week1_les1.pptx | EMS30_week1_les1.pdf |           |
-| EMS30_week1_les2.pptx | EMS30_week1_les2.pdf |           |
-| EMS30_week2_les1.pptx | EMS30_week2_les1.pdf |           |
-| EMS30_week2_les2.pptx | EMS30_week2_les2.pdf |           |
-| EMS30_week3_les1.pptx | EMS30_week3_les1.pdf |           |
-| EMS30_week3_les2.pptx | EMS30_week3_les2.pdf |           |
+| [Presentatie_EMS30_week_1_les_1.pptx](Presentaties/Presentatie_EMS30_week_1_les_1.pptx) | [Presentatie_EMS30_week_1_les_1.pdf](Presentaties/Presentatie_EMS30_week_1_les_1.pdf) |           |
+| [Presentatie_EMS30_week_1_les_2.pptx](Presentaties/Presentatie_EMS30_week_1_les_2.pptx) | [Presentatie_EMS30_week_1_les_2.pdf](Presentaties/Presentatie_EMS30_week_1_les_2.pdf) | Pointers: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx). Structs: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx) en [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm). Programma's uit presentatie: [linked_list_static.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_static/linked_list_static.c) en [linked_list_dynamic.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_dynamic/linked_list_dynamic.c). |
+| Presentatie_EMS30_week_2_les_1.pptx | Presentatie_EMS30_week_2_les_1.pdf |           |
+| Presentatie_EMS30_week_2_les_2.pptx | Presentatie_EMS30_week_2_les_2.pdf |           |
+| Presentatie_EMS30_week_3_les_1.pptx | Presentatie_EMS30_week_3_les_1.pdf |           |
+| Presentatie_EMS30_week_3_les_2.pptx | Presentatie_EMS30_week_3_les_2.pdf |           |
 |                       |                      | *In week 4 zijn er geen presentaties* |
 
 ## Opdrachten week 1 t/m 4
