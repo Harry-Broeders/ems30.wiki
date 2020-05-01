@@ -78,7 +78,7 @@ Kies 'C Managed Buid' en klik op de knop 'Next':
 
 Type een 'Project name' in (bijvoorbeeld `hello`), selecteer bij 'Project type:' onder 'Executable' het 'Hello World ANSI C Project' en selecteer bij 'Toolchains:' 'MinGW GCC': 
 
-![](figs\image-20200501143414627.png)
+![image-20200501143414627](figs/image-20200501143414627.png)
 
 **Let op!** Als bij 'Toolchains:' de optie 'CygWin GCC'  *niet* beschikbaar is, dan is het pad naar deze compiler niet in de omgevingsvariabele (environment variable) 'Path' opgenomen. Sluit in dit geval Eclipse af, pas de omgevingsvariabele 'Path' aan (zoals hierboven beschreven) en start Eclipse opnieuw op.
 
@@ -88,7 +88,7 @@ Sluit de tab 'Welcome' en als het goed is, zie je dan het volgende window:
 
 Compileer nu het programma door op het hamertje (links boven) te klikken. Als het goed is, verschijnt de volgende informatie in het console window van Eclipse:
 
-![](figs\image-20200501143957958.png)
+![image-20200501143957958](figs/image-20200501143957958.png)
 
 Klik nu met je rechtermuisknop op 'Hello' in de 'Project Explorer' en kies voor de menuoptie 'Run As>2 Local C/C++ Application':
 
