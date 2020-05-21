@@ -54,7 +54,7 @@ Klik vervolgens op de knop 'Nieuw'.
 
 Voeg het pad naar gcc toe, hoogstwaarschijnlijk is dit: `C:\msys64\usr\bin`
 
-Nu kun je Eclipse IDE for C/C++ Developers installeren. Je kunt dit programma vinden op: [https://www.eclipse.org/downloads/packages/release/2020-03/r/eclipse-ide-cc-developers-includes-incubating-components](https://www.eclipse.org/downloads/packages/release/2020-03/r/eclipse-ide-cc-developers-includes-incubating-components).
+Nu kun je Eclipse installeren. Je kunt dit programma vinden op: [https://www.eclipse.org/downloads/](https://www.eclipse.org/downloads/).
 
 Start het installatiebestand en kies 'Eclipse IDE for C/C++ Developers':
 
