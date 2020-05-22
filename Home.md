@@ -49,6 +49,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf. In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: http://c-faq.com/.
 - Veel gedetailleerde informatie over C kun je ook vinden op: http://en.cppreference.com/w/c.
+- Als je bij het debuggen in Eclipse de melding "Can't find a source file at ...", dan kun je [hier](EclipsePathProblem.md) lezen hoe je dit kunt voorkomen.
 - Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
 - Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).

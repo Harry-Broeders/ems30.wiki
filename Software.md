@@ -100,6 +100,8 @@ Als het goed is, verschijnt de output van het programma nu in het console window
 
 Je kunt het programma, indien gewenst, nogmaals uitvoeren door op de play knop (links boven) te klikken.
 
+Als je het programma stap voor stap wilt doorlopen, dan klik je met de rechtermuisknop op 'Hello' in de 'Project Explorer' en kies je voor de menuoptie 'Debug As>2 Local C/C++ Application'. Als vervolgens de melding "Can't find a source file at ...", dan kun je [hier](EclipsePathProblem.md) lezen hoe je dit kunt oplossen.
+
 ## CppCheck
 
 Je kunt dit programma downloaden van [http://cppcheck.sourceforge.net/](http://cppcheck.sourceforge.net/). De installatie wijst zichzelf.
