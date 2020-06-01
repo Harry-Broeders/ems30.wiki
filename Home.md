@@ -27,7 +27,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Presentatie_EMS30_week_2_les_2.pptx](Presentaties/Presentatie_EMS30_week_2_les_2.pptx) | [Presentatie_EMS30_week_2_les_2.pdf](Presentaties/Presentatie_EMS30_week_2_les_2.pdf) | Programma uit presentatie: [breuk-test.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test.zip). |
 | [Presentatie_EMS30_week_3_les_1.pptx](Presentaties/Presentatie_EMS30_week_3_les_1.pptx) | [Presentatie_EMS30_week_3_les_1.pdf](Presentaties/Presentatie_EMS30_week_3_les_1.pdf) | Programma's uit presentatie: [valgrindMemcheck](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/valgrindMemcheck), [DrMemory](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/DrMemory/) en [breuk-test-coverage.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test-coverage.zip). |
 | [Presentatie_EMS30_week_3_les_2.pptx](Presentaties/Presentatie_EMS30_week_3_les_2.pptx) | [Presentatie_EMS30_week_3_les_2.pdf](Presentaties/Presentatie_EMS30_week_3_les_2.pdf) | Programma uit presentatie: [foutje.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Opdrachten/progs/cppcheck/foutje.c). |
-|                       |                      | *In week 4 zijn er geen presentaties* |
+|                       |                      | *In week 4 zijn er geen presentaties.* |
 
 ## Opdrachten week 1 t/m 4
 
@@ -72,11 +72,30 @@ URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](htt
 
 ## Presentaties week 4 t/m 8
 
-*... volgt nog ...*
+De in de lessen gegeven presentaties kun je hier vinden:
+
+| Powerpoint                                                   | Pdf                                                          | Opmerkingen en verwijzingen                                  |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [Presentatie_EMS30_week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Presentatie_EMS30_week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf)| |
+| [Presentatie_EMS30_week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Presentatie_EMS30_week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) | |
+| [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) | |
+| [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) | |
+| Presentatie_EMS30_week_7_les_1.pptx | Presentatie_EMS30_week_7_les_1.pdf | *... volgt nog ...* |
+| Presentatie_EMS30_week_7_les_2.pptx | Presentatie_EMS30_week_7_les_2.pdf | *... volgt nog ...* |
+| Presentatie_EMS30_week_8_les_1.pptx | Presentatie_EMS30_week_8_les_1.pdf | *... volgt nog ...* |
+| Presentatie_EMS30_week_8_les_2.pptx | Presentatie_EMS30_week_8_les_2.pdf | *... volgt nog ...* |
 
 ## Opdrachten week 4 t/m 8
 
-*... volgt nog ...*
+| Opdrachten                                                   | Onderwerp                                |
+| ------------------------------------------------------------ | ---------------------------------------- |
+| [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++ |
+| [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++ |
+| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates |
+| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme |
+| Opdrachten_Week_7_Les_1.pdf | Datastructuren *... volgt nog ...*|
+| Opdrachten_Week_7_Les_2.pdf | Algoritmen, performance en big-O-notatie *... volgt nog ...* |
+| Eindopdracht_2.pdf Nakijkmodel.pdf | *... volgt nog ...* |
 
 ## Informatie week 4 t/m 8
 
