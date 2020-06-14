@@ -75,16 +75,16 @@ URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](htt
 
 De in de lessen gegeven presentaties kun je hier vinden:
 
-| Powerpoint                                                   | Pdf                                                          | Opmerkingen en verwijzingen                                  |
-| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [Presentatie_EMS30_week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Presentatie_EMS30_week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf)| |
-| [Presentatie_EMS30_week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Presentatie_EMS30_week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) | |
-| [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) | |
-| [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | |
-| [Presentatie_EMS30_week_7_les_7.pptx](Presentaties/Presentatie_EMS30_week_7_les_7.pptx) | [Opdrachten_Week_7_Les_7.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | |
-| Presentatie_EMS30_week_7_les_2.pptx | Presentatie_EMS30_week_7_les_2.pdf | *... volgt nog ...* |
-| Presentatie_EMS30_week_8_les_1.pptx | Presentatie_EMS30_week_8_les_1.pdf | *... volgt nog ...* |
-| Presentatie_EMS30_week_8_les_2.pptx | Presentatie_EMS30_week_8_les_2.pdf | *... volgt nog ...* |
+| Powerpoint                                                   | Pdf                                                          | Opmerkingen en verwijzingen |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------- |
+| [Presentatie_EMS30_week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Presentatie_EMS30_week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Presentatie_EMS30_week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) |                             |
+| [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
+| [Presentatie_EMS30_week_7_les_7.pptx](Presentaties/Presentatie_EMS30_week_7_les_7.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
+| Presentatie_EMS30_week_7_les_2.pptx                          | Presentatie_EMS30_week_7_les_2.pdf                           | *... volgt nog ...*         |
+| Presentatie_EMS30_week_8_les_1.pptx                          | Presentatie_EMS30_week_8_les_1.pdf                           | *... volgt nog ...*         |
+| Presentatie_EMS30_week_8_les_2.pptx                          | Presentatie_EMS30_week_8_les_2.pdf                           | *... volgt nog ...*         |
 
 ## Opdrachten week 4 t/m 8
 
