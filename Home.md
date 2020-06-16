@@ -82,7 +82,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) |                             |
 | [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
 | [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
-| Presentatie_EMS30_week_7_les_2.pptx                          | Presentatie_EMS30_week_7_les_2.pdf                           | *... volgt nog ...*         |
+|  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
 | Presentatie_EMS30_week_8_les_1.pptx                          | Presentatie_EMS30_week_8_les_1.pdf                           | *... volgt nog ...*         |
 | Presentatie_EMS30_week_8_les_2.pptx                          | Presentatie_EMS30_week_8_les_2.pdf                           | *... volgt nog ...*         |
 
@@ -95,7 +95,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates |
 | [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme |
 | [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren |
-| Opdrachten_Week_7_Les_2.pdf | Algoritmen, performance en big-O-notatie *... volgt nog ...* |
+| [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
 | Eindopdracht_2.pdf Nakijkmodel.pdf | *... volgt nog ...* |
 
 ## Informatie week 4 t/m 8
