@@ -83,7 +83,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
 | [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
 |  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
-| Presentatie_EMS30_week_8_les_1.pptx                          | Presentatie_EMS30_week_8_les_1.pdf                           | *... volgt nog ...*         |
+| [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx) | [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
 | Presentatie_EMS30_week_8_les_2.pptx                          | Presentatie_EMS30_week_8_les_2.pdf                           | *... volgt nog ...*         |
 
 ## Opdrachten week 4 t/m 8
