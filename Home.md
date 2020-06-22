@@ -96,7 +96,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme               |
 | [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren                           |
 | [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
-| [Eindopdracht_2.pdf](Opdrachten/Eindopdraht_2.pdf)           | *... volgt nog ...*                      |
+| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf)          | *... volgt nog ...*                      |
 
 ## Informatie week 4 t/m 8
 
