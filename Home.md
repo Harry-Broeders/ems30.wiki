@@ -90,14 +90,16 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
-| [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++ |
-| [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++ |
-| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates |
-| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme |
-| [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren |
+| [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++                           |
+| [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++            |
+| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates                                |
+| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme               |
+| [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren                           |
 | [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
-| Eindopdracht_2.pdf Nakijkmodel.pdf | *... volgt nog ...* |
+| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf)          | *... volgt nog ...*                      |
 
 ## Informatie week 4 t/m 8
 
-*... volgt nog ...*
+- Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
+- In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320](https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320).
+- Software waarmee je UML-diagrammen kunt ontwikkelen: [https://www.visual-paradigm.com/](https://www.visual-paradigm.com/). Je kunt gebruik maken van een 30 dagen license of van de gratis [community edition](https://www.visual-paradigm.com/editions/community/). 
