@@ -1,6 +1,6 @@
-# Software benodigd voor EMS30 kwartaal 4 2019-2020
+# Software benodigd voor EMS30 kwartaal 4 2020-2021
 
-De opdrachten kunnen dit jaar helaas niet in het lab worden  uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je hier. **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.** Als je liever met Linux werkt, dan is dat ook prima, je moet dan wel zelf gcc, gdb, git, valgrind, Python 3, Code Composer Studio en eventueel een C/C++ IDE op je Linux machine installeren. 
+De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je hier. **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.** Als je liever met Linux werkt, dan is dat ook prima, je moet dan wel zelf gcc, gdb, git, valgrind, Python 3, Code Composer Studio en eventueel een C/C++ IDE op je Linux machine installeren. 
 
 ## Thonny
 
@@ -58,11 +58,9 @@ Nu kun je Eclipse installeren. Je kunt dit programma vinden op: [https://www.ecl
 
 Start het installatiebestand en kies 'Eclipse IDE for C/C++ Developers':
 
-![image-20200426223921471](figs/image-20200426223921471.png)
+![image-20200426223921471](figs/image-202104122114.png)
 
 Klik na de installatie op 'Launch':
-
-![image-20200426224203737](figs/image-20200426224203737.png)
 
 Kies een Workspace directory en klik op 'Launch':
 
@@ -76,7 +74,7 @@ Kies 'C Managed Buid' en klik op de knop 'Next':
 
 ![image-20200426224648899](figs/image-20200426224648899.png)
 
-Type een 'Project name' in (bijvoorbeeld `hello`), selecteer bij 'Project type:' onder 'Executable' het 'Hello World ANSI C Project' en selecteer bij 'Toolchains:' 'MinGW GCC': 
+Type een 'Project name' in (bijvoorbeeld `hello`), selecteer bij 'Project type:' onder 'Executable' het 'Hello World ANSI C Project' en selecteer bij 'Toolchains:' 'Cygwin GCC': 
 
 ![image-20200501143414627](figs/image-20200501143414627.png)
 
