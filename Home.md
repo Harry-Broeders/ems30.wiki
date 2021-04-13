@@ -2,7 +2,7 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2019-2020.**
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2020-2021.**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
 
@@ -13,7 +13,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten kunnen dit jaar helaas niet in het lab worden  uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Presentaties week 1 t/m 4
 
