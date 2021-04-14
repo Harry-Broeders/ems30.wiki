@@ -1,19 +1,8 @@
 # EMS30 - Embedded Systems 3
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
-
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2019-2020.**
-
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
-
 ## Cursushandleiding
 
-- [Cursushandleiding\_EMS30.pdf](Cursushandleiding/Cursushandleiding_EMS30.pdf) om dubbelzijdig af te drukken.
-- [Cursushandleiding\_EMS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS30_ebook.pdf) om online te bekijken.
-
 ## Benodigde software
-
-De opdrachten kunnen dit jaar helaas niet in het lab worden  uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Presentaties week 1 t/m 4
 
@@ -21,10 +10,6 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 | Powerpoint            | Pdf                | Opmerkingen en verwijzingen |
 | --------------------- | -------------------- | --------- |
-| [Presentatie_EMS30_week_1_les_1.pptx](Presentaties/Presentatie_EMS30_week_1_les_1.pptx) | [Presentatie_EMS30_week_1_les_1.pdf](Presentaties/Presentatie_EMS30_week_1_les_1.pdf) | Programma's uit presentatie: [breuk.h](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.h), [breuk.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.c), [main.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/main.c) en [makefile](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/makefile). |
-| [Presentatie_EMS30_week_1_les_2.pptx](Presentaties/Presentatie_EMS30_week_1_les_2.pptx) | [Presentatie_EMS30_week_1_les_2.pdf](Presentaties/Presentatie_EMS30_week_1_les_2.pdf) | Pointers: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx). Structs: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx) en [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm). Programma's uit presentatie: [linked_list_static.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_static/linked_list_static.c) en [linked_list_dynamic.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_dynamic/linked_list_dynamic.c). |
-| [Presentatie_EMS30_week_2_les_1.pptx](Presentaties/Presentatie_EMS30_week_2_les_1.pptx) | [Presentatie_EMS30_week_2_les_1.pdf](Presentaties/Presentatie_EMS30_week_2_les_1.pdf) |           |
-| [Presentatie_EMS30_week_2_les_2.pptx](Presentaties/Presentatie_EMS30_week_2_les_2.pptx) | [Presentatie_EMS30_week_2_les_2.pdf](Presentaties/Presentatie_EMS30_week_2_les_2.pdf) | Programma uit presentatie: [breuk-test.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test.zip). |
 | [Presentatie_EMS30_week_3_les_1.pptx](Presentaties/Presentatie_EMS30_week_3_les_1.pptx) | [Presentatie_EMS30_week_3_les_1.pdf](Presentaties/Presentatie_EMS30_week_3_les_1.pdf) | Programma's uit presentatie: [valgrindMemcheck](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/valgrindMemcheck), [DrMemory](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/DrMemory/) en [breuk-test-coverage.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test-coverage.zip). |
 | [Presentatie_EMS30_week_3_les_2.pptx](Presentaties/Presentatie_EMS30_week_3_les_2.pptx) | [Presentatie_EMS30_week_3_les_2.pdf](Presentaties/Presentatie_EMS30_week_3_les_2.pdf) | Programma uit presentatie: [foutje.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Opdrachten/progs/cppcheck/foutje.c). |
 |                       |                      | *In week 4 zijn er geen presentaties.* |
@@ -35,33 +20,12 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
-| [Opdrachten_Week_1_Les_1.pdf](Opdrachten/Opdrachten_Week_1_Les_1.pdf) | Modules in C                             |
-| [Opdrachten_Week_1_Les_2.pdf](Opdrachten/Opdrachten_Week_1_Les_2.pdf) | Dynamisch geheugenallocatie              |
-| [Opdrachten_Week_2_Les_1.pdf](Opdrachten/Opdrachten_Week_2_Les_1.pdf) | Git                                      |
-| [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Unittesten                               |
 | [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
 | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
 | [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1                           |
 | [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1                |
 
 ## Informatie week 1 t/m 4
-
-- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) en [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home).
-- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf. In dit gratis boek kun je gedetailleerde informatie over C vinden.
-- Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: http://c-faq.com/.
-- Veel gedetailleerde informatie over C kun je ook vinden op: http://en.cppreference.com/w/c.
-- Als je bij het debuggen in Eclipse de melding "Can't find a source file at ...", dan kun je [hier](EclipsePathProblem.md) lezen hoe je dit kunt voorkomen.
-- Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
-- Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
-- Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
-- Het testframework µUnit: https://nemequ.github.io/munit/.
-- Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
-- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki).
-- Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
-- De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
-- De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
-- Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
-- Interessante marktstudie op het gebied van Embedded Systems: [EETimes_Embedded_2019_Embedded_Markets_Study.pdf](Documenten/EETimes_Embedded_2019_Embedded_Markets_Study.pdf).
 
 ## Studiemateriaal week 4 t/m 8
 
