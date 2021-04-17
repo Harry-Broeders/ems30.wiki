@@ -38,8 +38,8 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 | [Opdrachten_Week_1_Les_2.pdf](Opdrachten/Opdrachten_Week_1_Les_2.pdf) | Dynamisch geheugenallocatie              |
 | [Opdrachten_Week_2_Les_1.pdf](Opdrachten/Opdrachten_Week_2_Les_1.pdf) | Git                                      |
 | [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Unittesten                               |
-| *... volgt nog ...* | Memory tests en test coverage            |
-| *... volgt nog ...* | Coding standards en static code analysis |
+| [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
+| [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
 | *... volgt nog ...* | Eindopdracht 1                           |
 | *... volgt nog ...* | Herkansing Eindopdracht 1                |
 
