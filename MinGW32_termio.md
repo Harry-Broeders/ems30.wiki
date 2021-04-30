@@ -1,0 +1,6 @@
+# Gebruik van termio met MinGW32
+
+Om [Dr.Memory](https://drmemory.org/) te kunnen gebruiken moeten je MinGW32 gebruiken. Zie de [presentatie van week 3 les 1](https://bitbucket.org/HR_ELEKTRO/ems30/wiki/Presentaties/Presentatie_EMS30_week_3_les_1.pdf#page=7). MinGW heeft echter geen support voor [termio](https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/termios.h.html), zie [hier](https://stackoverflow.com/questions/20772965/where-to-obtain-termios-h/67333772#67333772). Als je een programma dat gebruik maakt van termio toch wilt testen met Dr. Memory dan kun je gebruik maken van de implementatie van termio die je hier kunt vinden: [https://github.com/chjchoi/kai/tree/master/project/linux-cortexm-1.9.0/A2F/gdb-2011.03/cs-cygwin-wrapper](https://github.com/chjchoi/kai/tree/master/project/linux-cortexm-1.9.0/A2F/gdb-2011.03/cs-cygwin-wrapper)
+
+In plaats van termio.h moet je dan [mingw-termios.h](https://raw.githubusercontent.com/chjchoi/kai/master/project/linux-cortexm-1.9.0/A2F/gdb-2011.03/cs-cygwin-wrapper/mingw-termios.h) includen en [mingw-termios.c](https://raw.githubusercontent.com/chjchoi/kai/master/project/linux-cortexm-1.9.0/A2F/gdb-2011.03/cs-cygwin-wrapper/mingw-termios.c) moet je meecompileren in je project.
+
