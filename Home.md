@@ -64,7 +64,14 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 - Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
 - Interessante marktstudie op het gebied van Embedded Systems: [EETimes_Embedded_2019_Embedded_Markets_Study.pdf](Documenten/EETimes_Embedded_2019_Embedded_Markets_Study.pdf).
 
-## Studiemateriaal week 4 t/m 8
+## Tips en Tricks week 1 t/m 4
+
+- Problemen met het debuggen in Eclipse? Zie [hier](EclipsePathProblem.md) en [hier](EclipseDebugProblem.md).
+- Problemen met temperatuur_logger uit opgave 1.1.4? Zie [hier](https://teams.microsoft.com/l/message/19:2a8090f0c5664ce88d902ccda1aea662@thread.tacv2/1618859651411?tenantId=ca6fbace-7cba-4d53-8681-a06284f7ff46&groupId=36c7c953-8e62-416a-8dd6-6f1ee7c07307&parentMessageId=1618859651411&teamName=EAS-ELE_EMS30_2020-2021&channelName=Algemeen&createdTime=1618859651411).
+- Problemen met het gebruik van `termio.h` met Dr.Memory? Zie [hier](MinGW32_termio.md).
+- 
+
+## Studiemateriaal week 5 t/m 8
 
 Harry Broeders. Dictaat Objectgeoriënteerd Programmeren in C++. 1ste ed.
 Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](https://bitbucket.org/HR_ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
@@ -72,17 +79,17 @@ Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](http
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
 
-## Presentaties week 4 t/m 8
+## Presentaties week 5 t/m 8
 
 De in de lessen gegeven presentaties kun je hier vinden:
 
 *... volgt nog ...*
 
-## Opdrachten week 4 t/m 8
+## Opdrachten week 5 t/m 8
 
 *... volgt nog ...*
 
-## Informatie week 4 t/m 8
+## Informatie week 5 t/m 8
 
 - Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
 - In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320](https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320).
