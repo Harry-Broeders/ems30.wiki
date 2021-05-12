@@ -4,16 +4,26 @@ Om [Dr.Memory](https://drmemory.org/) te kunnen gebruiken moeten je MinGW32 gebr
 
 ![](munit_mingw32.png)
 
-Dit kun je oplossen door regel 1331 in munit.c aan te passen.
+Dit kun je oplossen door regel 1330 t/m 1334 in munit.c aan te passen.
 
 Vervang:
 
 ```c
-stderr_buf = tmpfile();
+#if !defined(_WIN32) || defined(__MINGW32__)
+  stderr_buf = tmpfile();
+#else
+  tmpfile_s(&stderr_buf);
+#endif
 ```
 
 Door:
 
 ```c
-stderr_buf = stderr;
+#if defined(__MINGW32__)
+  stderr_buf = stderr;
+#elif !defined(_WIN32)
+  stderr_buf = tmpfile();
+#else
+  tmpfile_s(&stderr_buf);
+#endif
 ```
