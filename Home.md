@@ -57,7 +57,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
 - Het testframework µUnit: https://nemequ.github.io/munit/.
 - Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
-- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki).
+- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki). Hoe je die installeert, vind je [hier](cppcheclipse.md). ![](new.gif)
 - Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
