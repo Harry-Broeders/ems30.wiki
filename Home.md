@@ -84,11 +84,25 @@ URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](htt
 
 De in de lessen gegeven presentaties kun je hier vinden:
 
-*... volgt nog ...*
+| Powerpoint                                                   | Pdf                                                          | Opmerkingen en verwijzingen |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------- |
+| [Presentatie_EMS30_week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Presentatie_EMS30_week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Presentatie_EMS30_week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) |                             |
+| [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
+| [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
+|  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
+
+*... week 8 volgt nog ...*
 
 ## Opdrachten week 5 t/m 8
 
-*... volgt nog ...*
+| Opdrachten                                                   | Onderwerp                                |
+| ------------------------------------------------------------ | ---------------------------------------- |
+| [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++                           |
+| [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++            |
+
+*... rest volgt nog ...*
 
 ## Informatie week 5 t/m 8
 
