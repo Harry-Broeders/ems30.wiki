@@ -41,8 +41,8 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 | [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Unittesten                               |
 | [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
 | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
-| [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1  ![](new.gif)                         |
-| *... volgt nog ...* | Herkansing Eindopdracht 1                |
+| [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1                           |
+| *... volgt nog ...*                                          | Herkansing Eindopdracht 1                |
 
 ## Informatie week 1 t/m 4
 
@@ -57,7 +57,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
 - Het testframework µUnit: https://nemequ.github.io/munit/.
 - Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
-- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki). Hoe je die installeert, vind je [hier](cppcheclipse.md). ![](new.gif)
+- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki). Hoe je die installeert, vind je [hier](cppcheclipse.md).
 - Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
@@ -69,8 +69,8 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 - Problemen met het debuggen in Eclipse? Zie [hier](EclipsePathProblem.md) en [hier](EclipseDebugProblem.md).
 - Problemen met temperatuur_logger uit opgave 1.1.4? Zie [hier](https://teams.microsoft.com/l/message/19:2a8090f0c5664ce88d902ccda1aea662@thread.tacv2/1618859651411?tenantId=ca6fbace-7cba-4d53-8681-a06284f7ff46&groupId=36c7c953-8e62-416a-8dd6-6f1ee7c07307&parentMessageId=1618859651411&teamName=EAS-ELE_EMS30_2020-2021&channelName=Algemeen&createdTime=1618859651411).
 - Problemen met het gebruik van `termio.h` met Dr.Memory? Zie [hier](MinGW32_termio.md).
-- Problemen met het gebruik van  µUnit met Dr.Memory? Zie [hier](MinGW32_munit.md). ![](new.gif)
-- Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md). ![](new.gif)
+- Problemen met het gebruik van  µUnit met Dr.Memory? Zie [hier](MinGW32_munit.md).
+- Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md).
 
 ## Studiemateriaal week 5 t/m 8
 
@@ -80,7 +80,7 @@ Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](http
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
 
-## Presentaties week 5 t/m 8
+## Presentaties week 5 t/m 8  ![](new.gif)
 
 De in de lessen gegeven presentaties kun je hier vinden:
 
@@ -95,7 +95,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 *... week 8 volgt nog ...*
 
-## Opdrachten week 5 t/m 8
+## Opdrachten week 5 t/m 8  ![](new.gif)
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
