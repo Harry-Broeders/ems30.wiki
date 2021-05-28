@@ -13,8 +13,6 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 ## Opdrachten week 1 t/m 4
 
-Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf).
-
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
 | [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1                |

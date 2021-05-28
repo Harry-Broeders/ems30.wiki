@@ -31,7 +31,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 ## Opdrachten week 1 t/m 4
 
-Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf).
+Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel1.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel1.pdf).
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
@@ -96,6 +96,9 @@ De in de lessen gegeven presentaties kun je hier vinden:
 *... week 8 volgt nog ...*
 
 ## Opdrachten week 5 t/m 8
+
+Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
+
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
