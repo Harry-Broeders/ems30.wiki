@@ -97,7 +97,7 @@ De in de lessen gegeven presentaties kun je hier vinden:
 
 ## Opdrachten week 5 t/m 8
 
-Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
+Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).  ![](new.gif)
 
 
 | Opdrachten                                                   | Onderwerp                                |
