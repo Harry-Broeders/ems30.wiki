@@ -6,24 +6,13 @@
 
 ## Presentaties week 1 t/m 4
 
-De in de lessen gegeven presentaties kun je hier vinden:
-
-| Powerpoint            | Pdf                | Opmerkingen en verwijzingen |
-| --------------------- | -------------------- | --------- |
-
 ## Opdrachten week 1 t/m 4
-
-| Opdrachten                                                   | Onderwerp                                |
-| ------------------------------------------------------------ | ---------------------------------------- |
-| [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1                |
 
 ## Informatie week 1 t/m 4
 
 ## Studiemateriaal week 4 t/m 8
 
 ## Presentaties week 4 t/m 8
-
-De in de lessen gegeven presentaties kun je hier vinden:
 
 | [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx) | [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
 | [Presentatie_EMS30_week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx) | [Presentatie_EMS30_week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) |

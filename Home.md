@@ -42,7 +42,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 | [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
 | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
 | [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1                           |
-| *... volgt nog ...*                                          | Herkansing Eindopdracht 1                |
+| [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1  ![](new.gif)              |
 
 ## Informatie week 1 t/m 4
 
@@ -98,7 +98,6 @@ De in de lessen gegeven presentaties kun je hier vinden:
 ## Opdrachten week 5 t/m 8
 
 Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).  ![](new.gif)
-
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
