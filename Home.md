@@ -42,7 +42,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 | [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
 | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
 | [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1                           |
-| [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1  ![](new.gif)              |
+| [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1              |
 
 ## Informatie week 1 t/m 4
 
@@ -92,27 +92,26 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
 | [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
 |  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
-
-*... week 8 volgt nog ...*
+| [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx)  ![](new.gif)| [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx)  ![](new.gif)| [Presentatie_EMS30_week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) |
 
 ## Opdrachten week 5 t/m 8
 
-Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).  ![](new.gif)
+Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
 
 | Opdrachten                                                   | Onderwerp                                |
 | ------------------------------------------------------------ | ---------------------------------------- |
 | [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++                           |
 | [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++            |
-| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates  ![](new.gif)                              |
-| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme ![](new.gif)               |
-| [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren  ![](new.gif)                          |
-| [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie ![](new.gif)|
-
-*... rest volgt nog ...*
+| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates                               |
+| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme               |
+| [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren                          |
+| [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
+| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf) | Eindopdracht 2  ![](new.gif)                           |
 
 ## Informatie week 5 t/m 8
 
 - Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
 - In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320](https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320).
-- De styleguide die wij gebruiken bij het schrijven van C++ code kun je hier vinden: https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md  ![](new.gif)
+- De styleguide die wij gebruiken bij het schrijven van C++ code kun je hier vinden: https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 - Software waarmee je UML-diagrammen kunt ontwikkelen: [https://www.visual-paradigm.com/](https://www.visual-paradigm.com/). Je kunt gebruik maken van een 30 dagen license of van de gratis [community edition](https://www.visual-paradigm.com/editions/community/).
