@@ -92,8 +92,8 @@ De in de lessen gegeven presentaties kun je hier vinden:
 | [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
 | [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
 |  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
-| [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx)  ![](new.gif)| [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
-| [Presentatie_EMS30_week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx)  ![](new.gif)| [Presentatie_EMS30_week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) |
+| [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx)  | [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
+| [Presentatie_EMS30_week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx) | [Presentatie_EMS30_week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) |
 
 ## Opdrachten week 5 t/m 8
 
@@ -107,7 +107,9 @@ Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [
 | [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme               |
 | [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren                          |
 | [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
-| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf) | Eindopdracht 2  ![](new.gif)                           |
+| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf) | Eindopdracht 2                           |
+| [Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf) | Herkansing Eindopdracht 2  ![](new.gif)               |
+
 
 ## Informatie week 5 t/m 8
 
