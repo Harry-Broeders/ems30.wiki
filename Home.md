@@ -2,6 +2,8 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2021-2022.**
+
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
 
 ## Cursushandleiding
@@ -11,36 +13,27 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse of Visual Studio Code, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
-## Presentaties week 1 t/m 4
+## Planning week 1 t/m 4
 
-De in de lessen gegeven presentaties kun je hier vinden:
+Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel1.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel1.pdf).
 
-| Powerpoint            | Pdf                | Opmerkingen en verwijzingen |
-| --------------------- | -------------------- | --------- |
-| [Presentatie_EMS30_week_1_les_1.pptx](Presentaties/Presentatie_EMS30_week_1_les_1.pptx) | [Presentatie_EMS30_week_1_les_1.pdf](Presentaties/Presentatie_EMS30_week_1_les_1.pdf) | Programma's uit presentatie: [breuk.h](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.h), [breuk.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.c), [main.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/main.c) en [makefile](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/makefile). |
-| [Presentatie_EMS30_week_1_les_2.pptx](Presentaties/Presentatie_EMS30_week_1_les_2.pptx) | [Presentatie_EMS30_week_1_les_2.pdf](Presentaties/Presentatie_EMS30_week_1_les_2.pdf) | Pointers: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx). Structs: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx) en [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm). Programma's uit presentatie: [linked_list_static.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_static/linked_list_static.c) en [linked_list_dynamic.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_dynamic/linked_list_dynamic.c). |
-| [Presentatie_EMS30_week_2_les_1.pptx](Presentaties/Presentatie_EMS30_week_2_les_1.pptx) | [Presentatie_EMS30_week_2_les_1.pdf](Presentaties/Presentatie_EMS30_week_2_les_1.pdf) |           |
-| [Presentatie_EMS30_week_2_les_2.pptx](Presentaties/Presentatie_EMS30_week_2_les_2.pptx) | [Presentatie_EMS30_week_2_les_2.pdf](Presentaties/Presentatie_EMS30_week_2_les_2.pdf) | Programma uit presentatie: [breuk-test.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test.zip). |
-| [Presentatie_EMS30_week_3_les_1.pptx](Presentaties/Presentatie_EMS30_week_3_les_1.pptx) | [Presentatie_EMS30_week_3_les_1.pdf](Presentaties/Presentatie_EMS30_week_3_les_1.pdf) | Programma's uit presentatie: [valgrindMemcheck](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/valgrindMemcheck), [DrMemory](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/DrMemory/) en [breuk-test-coverage.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test-coverage.zip). |
-| [Presentatie_EMS30_week_3_les_2.pptx](Presentaties/Presentatie_EMS30_week_3_les_2.pptx) | [Presentatie_EMS30_week_3_les_2.pdf](Presentaties/Presentatie_EMS30_week_3_les_2.pdf) | Programma uit presentatie: [foutje.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Opdrachten/progs/cppcheck/foutje.c). |
-|                       |                      | *In week 4 zijn er geen presentaties.* |
+| Powerpoint                                                            | Pdf                                                                 | Onderwerp                                | Labopdrachten                                                         | Opmerkingen en verwijzingen                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Week_1_les_1.pptx](Presentaties/Presentatie_EMS30_week_1_les_1.pptx) | [Week_1_les_1.pdf](Presentaties/Presentatie_EMS30_week_1_les_1.pdf) | Modules in C                             | [Opdrachten_Week_1_Les_1.pdf](Opdrachten/Opdrachten_Week_1_Les_1.pdf) | Programma's uit presentatie: [breuk.h](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.h), [breuk.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/breuk.c), [main.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/main.c) en [makefile](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk/makefile).                                                                                                                                                                                                                |
+| [Week_1_les_2.pptx](Presentaties/Presentatie_EMS30_week_1_les_2.pptx) | [Week_1_les_2.pdf](Presentaties/Presentatie_EMS30_week_1_les_2.pdf) | Dynamisch geheugenallocatie              | [Opdrachten_Week_1_Les_2.pdf](Opdrachten/Opdrachten_Week_1_Les_2.pdf) | Pointers: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx). Structs: [EMS20_week2_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx) en [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm). Programma's uit presentatie: [linked_list_static.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_static/linked_list_static.c) en [linked_list_dynamic.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/linked_list_dynamic/linked_list_dynamic.c). |
+| [Week_2_les_1.pptx](Presentaties/Presentatie_EMS30_week_2_les_1.pptx) | [Week_2_les_1.pdf](Presentaties/Presentatie_EMS30_week_2_les_1.pdf) | Git                                      | [Opdrachten_Week_2_Les_1.pdf](Opdrachten/Opdrachten_Week_2_Les_1.pdf) |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| [Week_2_les_2.pptx](Presentaties/Presentatie_EMS30_week_2_les_2.pptx) | [Week_2_les_2.pdf](Presentaties/Presentatie_EMS30_week_2_les_2.pdf) | Unittesten                               | [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Programma uit presentatie: [breuk-test.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test.zip).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| [Week_3_les_1.pptx](Presentaties/Presentatie_EMS30_week_3_les_1.pptx) | [Week_3_les_1.pdf](Presentaties/Presentatie_EMS30_week_3_les_1.pdf) | Memory tests en test coverage            | [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Programma's uit presentatie: [valgrindMemcheck](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/valgrindMemcheck), [DrMemory](https://bitbucket.org/HR_ELEKTRO/ems30/src/master/Programmas/DrMemory/) en [breuk-test-coverage.zip](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Programmas/breuk-test-coverage.zip).                                                                                                                                                                                                                                                                    |
+| [Week_3_les_2.pptx](Presentaties/Presentatie_EMS30_week_3_les_2.pptx) | [Week_3_les_2.pdf](Presentaties/Presentatie_EMS30_week_3_les_2.pdf) | Coding standards en static code analysis | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Programma uit presentatie: [foutje.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Opdrachten/progs/cppcheck/foutje.c).                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|                                                                       |                                                                     |                                          | *Zie: eindopdracht week1 t/m 4*                                       | *In week 4 zijn er geen presentaties.*                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-## Opdrachten week 1 t/m 4
+## Eindopdracht week 1 t/m 4
 
-Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel1.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel1.pdf).
+Eindopdracht_1.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-| Opdrachten                                                   | Onderwerp                                |
-| ------------------------------------------------------------ | ---------------------------------------- |
-| [Opdrachten_Week_1_Les_1.pdf](Opdrachten/Opdrachten_Week_1_Les_1.pdf) | Modules in C                             |
-| [Opdrachten_Week_1_Les_2.pdf](Opdrachten/Opdrachten_Week_1_Les_2.pdf) | Dynamisch geheugenallocatie              |
-| [Opdrachten_Week_2_Les_1.pdf](Opdrachten/Opdrachten_Week_2_Les_1.pdf) | Git                                      |
-| [Opdrachten_Week_2_Les_2.pdf](Opdrachten/Opdrachten_Week_2_Les_2.pdf) | Unittesten                               |
-| [Opdrachten_Week_3_Les_1.pdf](Opdrachten/Opdrachten_Week_3_Les_1.pdf) | Memory tests en test coverage            |
-| [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Coding standards en static code analysis |
-| [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) | Eindopdracht 1                           |
-| [Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) | Herkansing Eindopdracht 1              |
+Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ## Informatie week 1 t/m 4
 
@@ -80,34 +73,25 @@ URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](htt
 
 ## Presentaties week 5 t/m 8
 
-De in de lessen gegeven presentaties kun je hier vinden:
+Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
 
-| Powerpoint                                                   | Pdf                                                          | Opmerkingen en verwijzingen |
-| ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------- |
-| [Presentatie_EMS30_week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Presentatie_EMS30_week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf) |                             |
-| [Presentatie_EMS30_week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Presentatie_EMS30_week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) |                             |
-| [Presentatie_EMS30_week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Presentatie_EMS30_week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) |                             |
-| [Presentatie_EMS30_week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Presentatie_EMS30_week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) |                             |
-| [Presentatie_EMS30_week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Presentatie_EMS30_week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) |                             |
-|  [Presentatie_EMS30_week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Presentatie_EMS30_week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) |                             |
-| [Presentatie_EMS30_week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx)  | [Presentatie_EMS30_week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) |                             |
-| [Presentatie_EMS30_week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx) | [Presentatie_EMS30_week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) |
+| Powerpoint                                                            | Pdf                                                                 | Onderwerp                                | Labopdrachten                                                         |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------- |
+| [Week_5_les_1.pptx](Presentaties/Presentatie_EMS30_week_5_les_1.pptx) | [Week_5_les_1.pdf](Presentaties/Presentatie_EMS30_week_5_les_1.pdf) | Van C naar C++                           | [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) |
+| [Week_5_les_2.pptx](Presentaties/Presentatie_EMS30_week_5_les_2.pptx) | [Week_5_les_2.pdf](Presentaties/Presentatie_EMS30_week_5_les_2.pdf) | User-defined Data Type in C++            | [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) |
+| [Week_6_les_1.pptx](Presentaties/Presentatie_EMS30_week_6_les_1.pptx) | [Week_6_les_1.pdf](Presentaties/Presentatie_EMS30_week_6_les_1.pdf) | Templates                                | [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) |
+| [Week_6_les_2.pptx](Presentaties/Presentatie_EMS30_week_6_les_2.pptx) | [Week_6_les_2.pdf](Presentaties/Presentatie_EMS30_week_6_les_2.pdf) | Overerving en polymorfisme               | [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) |
+| [Week_7_les_1.pptx](Presentaties/Presentatie_EMS30_week_7_les_1.pptx) | [Week_7_les_1.pdf](Presentaties/Presentatie_EMS30_week_7_les_1.pdf) | Datastructuren                           | [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) |
+| [Week_7_les_2.pptx](Presentaties/Presentatie_EMS30_week_7_les_2.pptx) | [Week_7_les_2.pdf](Presentaties/Presentatie_EMS30_week_7_les_2.pdf) | Algoritmen, performance en big-O-notatie | [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) |
+| [Week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx) | [Week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) | UML use cases en klassediagram           | *Zie: eindopdracht week5 t/m 8*                                       |
+| [Week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx) | [Week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) | UML                                      |                                                                       |
+| sequentie-, toestands- en activiteitendiagram                         | *Zie: eindopdracht week5 t/m 8*                                     |                                          |                                                                       |
 
-## Opdrachten week 5 t/m 8
+## Eindopdracht week 5 t/m 8
 
-Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten\_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
+Eindopdracht_2.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-| Opdrachten                                                   | Onderwerp                                |
-| ------------------------------------------------------------ | ---------------------------------------- |
-| [Opdrachten_Week_5_Les_1.pdf](Opdrachten/Opdrachten_Week_5_Les_1.pdf) | Van C naar C++                           |
-| [Opdrachten_Week_5_Les_2.pdf](Opdrachten/Opdrachten_Week_5_Les_2.pdf) | User-defined Data Type in C++            |
-| [Opdrachten_Week_6_Les_1.pdf](Opdrachten/Opdrachten_Week_6_Les_1.pdf) | Templates                               |
-| [Opdrachten_Week_6_Les_2.pdf](Opdrachten/Opdrachten_Week_6_Les_2.pdf) | Overerving en polymorfisme               |
-| [Opdrachten_Week_7_Les_1.pdf](Opdrachten/Opdrachten_Week_7_Les_1.pdf) | Datastructuren                          |
-| [Opdrachten_Week_7_Les_2.pdf](Opdrachten/Opdrachten_Week_7_Les_2.pdf) | Algoritmen, performance en big-O-notatie |
-| [Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf) | Eindopdracht 2                           |
-| [Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf) | Herkansing Eindopdracht 2  ![](new.gif)               |
-
+Eindopdracht_2_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ## Informatie week 5 t/m 8
 
