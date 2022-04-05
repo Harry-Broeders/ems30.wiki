@@ -26,6 +26,7 @@ De omgeving is grafisch dus ook als je geen ervaring hebt met linux kun je hierm
 
 ## 1.1. software op de image
 Op de image heeft de docent de volgende dingen geinstalleerd:
+
 - Linux OS met GNOME
 - Alle compilers en build tools
 - Eclipse
@@ -33,10 +34,9 @@ Op de image heeft de docent de volgende dingen geinstalleerd:
 - Visual Studio Code- 
 - Valgrind, cppcheck en andere controle tools
 
-In andere worden, alles wat je nodig hebt voor dit vak en meer.
-
 ## 1.2. minimum eisen
 Om een VM te kunnen draaien moet je PC/laptop aan de volgende minimum dingen voldoen:
+
 - Werkgeheugen boven 4GB
 - tenminste 13GB vrije ruimte op je PC, de image is 5GB om te downloaden, maar pakt uit naar 12.5GB
 - CPU met virtualisatie
@@ -52,6 +52,7 @@ Mocht het "Disabled" zeggen dan zul je in je bios virtualisatie aan moeten zette
 Als het "Enabled" zegt dan kun je meteen verder.
 
 ## 1.3. Virtualisatie in BIOS/UEFI aanzetten
+
 - Om in de BIOS/UEFI te komen moet je meestel een knop als DEL , F10, F11 of F12 indrukken bij het opstarten van je pc/laptop. Meestal zie je kort op het scherm welk knop je moet hebben.
 - Ben je in de BIOS zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke laptop anders, zoek het eventueel op in de handleiding van je laptop.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
@@ -142,4 +143,3 @@ Wanneer je de virtuele machine open hebt staan en je plugt een nieuw USB apparaa
 ![](figs/vmware_usb.jpg)
 
 De **host** is dan het OS van je laptop, waarschijnlijk Windows of MacOS. Voor bijvoorbeeld de Launchpad CC3220S moet je het USB apparaat doorkoppelen aan de Virtuele Machine zodat Code Composer Studio binnen de VM ook kan communiceren met de Launchpad.
-
