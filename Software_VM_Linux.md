@@ -41,20 +41,20 @@ Om een VM te kunnen draaien moet je PC/laptop aan de volgende minimum dingen vol
 - tenminste 13GB vrije ruimte op je PC, de image is 5GB om te downloaden, maar pakt uit naar 12.5GB
 - CPU met virtualisatie
   
-Een snelle check om te kijken of je CPU het ondersteund en of je dit moet aanzetten in de bios kun je met taskmanager doen.
+Een snelle check om te kijken of je CPU het ondersteunt en of je dit moet aanzetten in de bios kun je met taskmanager doen.
 
 Druk op CTRL+SHIFT+ESC om task manager te openen.
 
 ![](figs/taskmgr.jpg)
 
-Als het kopje "Virtualization" mist dan ondersteund je CPU geen virtualisatie en zul je de windows weg moeten nemen en alle software zelf los gaan installeren.
+Als het kopje "Virtualization" mist dan ondersteunt je CPU geen virtualisatie en zul je de windows weg moeten nemen en alle software zelf los gaan installeren.
 Mocht het "Disabled" zeggen dan zul je in je bios virtualisatie aan moeten zetten. 
 Als het "Enabled" zegt dan kun je meteen verder.
 
 ## 1.3. Virtualisatie in BIOS/UEFI aanzetten
 
-- Om in de BIOS/UEFI te komen moet je meestel een knop als DEL , F10, F11 of F12 indrukken bij het opstarten van je pc/laptop. Meestal zie je kort op het scherm welk knop je moet hebben.
-- Ben je in de BIOS zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke laptop anders, zoek het eventueel op in de handleiding van je laptop.
+- Om in de BIOS/UEFI te komen moet je vaak een knop als DEL , F10, F11 of F12 indrukken bij het opstarten van je pc/laptop. Bij het opstarten van je laptop zie je vaak kort op het scherm met welke knop je in de bios komt.
+- Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke laptop anders, zoek het eventueel op in de handleiding van je laptop.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
 # 2. Installatie VMWare player en image
@@ -62,7 +62,7 @@ Op de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een 
 
 Download en installeer vmware player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
 
-Na het installeren en starten van VMWare player, is er onder "Mijn documneten" een folder aangemaakt genaamd "Virtual Machines". Download EMS30_vmware.zip en pak het uit in deze folder.
+Na het installeren en starten van VMWare player, is er onder "Mijn documenten" een folder aangemaakt genaamd "Virtual Machines". Download EMS30_vmware.zip en pak het uit in deze folder.
 
 Start VMWare player en ga naar Open. Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx 
 
@@ -72,8 +72,8 @@ Voor de nieuwe VM zul je wat instellingen moeten aanpassen.
 ![](figs/vm_settings.jpg)
 
 - Geheugen voor de VM kun je het beste op de helft van je laptop geheugen instellen.
-- Aantal processor cores mag gelijk zijn aan het aantal cores wat je hebt (inclusief virtuele cores). Als je het niet zeker weet kun je dit ook in Task Manager zien, hierboven heeft de PC 16 "Logical processors" en zou ik dus de VM op 16 kunnen zetten.
-- Onder Options -> Shared Folders zou je "Folder Sharing" aan kunnen zetten. Dit stelt jou in staat een map op het OS te delen met de VM.
+- Aantal processor cores mag gelijk zijn aan het aantal cores wat je hebt (inclusief logische cores). Als je het niet zeker weet kun je dit ook in Task Manager zien, hierboven heeft mijn PC 16 "Logical processors" en zou ik dus de VM op 16 kunnen zetten.
+- Onder Options -> Shared Folders zou je "Folder Sharing" aan kunnen zetten. Dit stelt jou in staat een map op het OS te delen met de VM. Standaard kun je al bestanden kopiëren tussen het OS en de VM.
 
 # 3. Eerste keer starten
 ## 3.1. Inloggen en schijfruimte vergroten
@@ -81,7 +81,7 @@ Log in met gebruiker '**student**' en wachtwoord '**temppwd**'.
 Na de eerste keer inloggen zie je het volgende venster verschijnen:
 ![](figs/vm_boot.jpg)
 
-Dit komt omdat de image is geminimaliseerd voor distributie. Om meer ruimte vrij te maken kun je het volgende doen:
+Je kunt op **Ignore** drukken. Het venster verschijnt omdat de image is geminimaliseerd voor distributie. Om meer ruimte vrij te maken kun je het volgende doen:
 Open het programma '**Disks**' door linksboven op Activities te drukken en te zoeken naar '**Disks**.
 
 ![](figs/vm_boot._disksjpg.jpg)
@@ -90,7 +90,7 @@ Selecteer binnen disks de 2e partitie en klik op resize
 
 ![](figs/vm_boot._disks_resize.jpg)
 
-Vergroot de partitie naar wens. Alle software is reeds geinstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat enige extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op je eigen hardeschijf. Druk uiteindelijk op "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
+Vergroot de partitie naar wens. Alle software is reeds geïnstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat enige extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op je eigen harde schijf. Druk uiteindelijk op "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
 
 ## 3.2. GIT opzetten
 
@@ -104,9 +104,9 @@ Deze naam verschijnt dus bij elke commit op bitbucket.
 
 ### 3.2.1. SSH Keys
 
-Het is handig om even een SSH sleutel aan te maken zodat je voor verder gebruik nooi meer een wachtwoord of gebruikersnaam hoeft in te typen.
+Het is handig om even een SSH sleutel aan te maken zodat je voor verder gebruik nooit meer een wachtwoord of gebruikersnaam hoeft in te typen.
 
-Je hoeft slechts een commando uit te voeren
+Je hoeft slechts 2 commando's uit te voeren in de terminal
   
     $ ssh-keygen
 
