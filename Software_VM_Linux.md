@@ -4,29 +4,29 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 
 [TOC]
 
-# 1. De Image 
-De docent heeft een image opgesteld met alle benodigde software aanwezig in een linux omgeving. 
+# 1. De image 
+De docent heeft een image opgesteld met alle benodigde software aanwezig in een Linux omgeving. 
 
 ![](figs/overzicht.PNG.jpg)
 
-De omgeving is grafisch dus ook als je geen ervaring hebt met linux kun je hiermee werken.
+De omgeving is grafisch dus ook als je geen ervaring hebt met Linux kun je hiermee werken.
 
-## 1.1. software op de image
+## 1.1. Software op de image
 Op de image heeft de docent de volgende dingen geinstalleerd:
 
 - Linux OS met GNOME
 - Alle compilers en build tools
 - Eclipse
 - Code Composer Studio
-- Visual Studio Code- 
+- Visual Studio Code
 - Valgrind, cppcheck en andere controle tools
 
-## 1.2. minimum eisen
+## 1.2. Minimum eisen
 Om een VM te kunnen draaien moet je PC/laptop aan de volgende minimum dingen voldoen:
 
-- Werkgeheugen boven 4GB
-- tenminste 13GB vrije ruimte op je PC, de image is 5GB om te downloaden, maar pakt uit naar 12.5GB
-- CPU met virtualisatie
+- werkgeheugen boven 4 GB;
+- tenminste 13 GB vrije ruimte op je PC, de image is 5 GB om te downloaden, maar pakt uit naar 12.5 GB;
+- CPU met virtualisatie.
   
 Een snelle check om te kijken of je CPU het ondersteunt en of je dit moet aanzetten in de bios kun je met taskmanager doen.
 
@@ -34,14 +34,14 @@ Druk op CTRL+SHIFT+ESC om task manager te openen.
 
 ![](figs/taskmgr.jpg)
 
-Als het kopje "Virtualization" mist dan ondersteunt je CPU geen virtualisatie en zul je de windows weg moeten nemen en alle software zelf los gaan installeren.
-Mocht het "Disabled" zeggen dan zul je in je bios virtualisatie aan moeten zetten. 
+Als het kopje "Virtualization" mist dan ondersteunt je CPU geen virtualisatie en zul je [Windows moeten gebruiken en alle software zelf los moeten installeren](Software_Windows.md).
+Mocht het "Disabled" zeggen dan zul je in je BIOS virtualisatie aan moeten zetten. 
 Als het "Enabled" zegt dan kun je meteen verder.
 
 ## 1.3. Virtualisatie in BIOS/UEFI aanzetten
 
-- Om in de BIOS/UEFI te komen moet je vaak een knop als DEL , F10, F11 of F12 indrukken bij het opstarten van je pc/laptop. Bij het opstarten van je laptop zie je vaak kort op het scherm met welke knop je in de bios komt.
-- Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke laptop anders, zoek het eventueel op in de handleiding van je laptop.
+- Om in de BIOS/UEFI te komen moet je vaak een knop als DEL, F10, F11 of F12 indrukken bij het opstarten van je pc. Bij het opstarten van je pc zie je vaak kort op het scherm met welke knop je in de BIOS komt.
+- Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke pc anders, zoek het eventueel op in de handleiding van je pc.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
 # 2. Installatie VMWare player en image
@@ -49,7 +49,7 @@ Op de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een 
 
 Download en installeer vmware player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
 
-Na het installeren en starten van VMWare player, is er onder "Mijn documenten" een folder aangemaakt genaamd "Virtual Machines". Download EMS30_vmware.zip en pak het uit in deze folder.
+Na het installeren en starten van VMWare player, is er onder "Mijn documenten" een folder aangemaakt genaamd "Virtual Machines". Download het bestand EMS30_vmware.zip dat te vinden is in het EMS30 Team onder Bestanden>Lesmateriaal en pak het uit in deze folder.
 
 Start VMWare player en ga naar Open. Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx 
 
