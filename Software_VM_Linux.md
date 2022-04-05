@@ -66,6 +66,7 @@ Voor de nieuwe VM zul je wat instellingen moeten aanpassen.
 ## 3.1. Inloggen en schijfruimte vergroten
 Log in met gebruiker '**student**' en wachtwoord '**temppwd**'.
 Na de eerste keer inloggen zie je het volgende venster verschijnen:
+
 ![](figs/vm_boot.jpg)
 
 Je kunt op **Ignore** drukken. Het venster verschijnt omdat de image is geminimaliseerd voor distributie. Om meer ruimte vrij te maken kun je het volgende doen:
@@ -108,6 +109,7 @@ Kopieer de publieke sleutel en voeg deze toe aan je bitbucket account (Via Bitbu
 ![](figs/ssh_keygen.png)
 
 Plak de sleutel in het veld en druk op Add Key
+
 ![](figs/bitbucket_ssh.jpg)
 
 Dat is alles! Bij het vinden van de repository clone link vanuit bitbucket, kies je nu voor de SSH versie. 
