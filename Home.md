@@ -13,7 +13,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een aantal programma's: Thonny, Code Composer Studio, SourceTree of git for Windows, MSYS2, Eclipse of Visual Studio Code, CppCheck en DrMemory. Een  installatiehandleiding voor Windows vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een groot aantal programma's. Een  installatiehandleiding vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+
+## Benodigde hardware
+
+Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
 
 ## Planning week 1 t/m 4
 
