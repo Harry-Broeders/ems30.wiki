@@ -2,20 +2,7 @@
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van een virtual machine waarin Linux draait waarop alle benodigde software al is geïnstalleerd. Op deze pagina wordt uitgelegd hoe je deze virtual machine installeert en gebruikt.
 
-- [Software benodigd voor EMS30 kwartaal 4](#software-benodigd-voor-ems30-kwartaal-4)
-- [1. De Image](#1-de-image)
-  - [1.1. software op de image](#11-software-op-de-image)
-  - [1.2. minimum eisen](#12-minimum-eisen)
-  - [1.3. Virtualisatie in BIOS/UEFI aanzetten](#13-virtualisatie-in-biosuefi-aanzetten)
-- [2. Installatie VMWare player en image](#2-installatie-vmware-player-en-image)
-  - [2.1. Instellingen voor VM](#21-instellingen-voor-vm)
-- [3. Eerste keer starten](#3-eerste-keer-starten)
-  - [3.1. Inloggen en schijfruimte vergroten](#31-inloggen-en-schijfruimte-vergroten)
-  - [3.2. GIT opzetten](#32-git-opzetten)
-    - [3.2.1. SSH Keys](#321-ssh-keys)
-  - [3.3. GIT gebruiken](#33-git-gebruiken)
-- [4. Applicaties starten](#4-applicaties-starten)
-- [5. USB devices](#5-usb-devices)
+[TOC]
 
 # 1. De Image 
 De docent heeft een image opgesteld met alle benodigde software aanwezig in een linux omgeving. 
