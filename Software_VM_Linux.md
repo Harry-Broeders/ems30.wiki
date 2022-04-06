@@ -44,25 +44,29 @@ Als het "Enabled" zegt dan kun je meteen verder.
 - Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke pc anders, zoek het eventueel op in de handleiding van je pc.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
-# 2. Installatie VMWare player en image
-Om de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een gratis beschikbare applicatie.
+# 2. Installatie VMware Workstation Player en image
+Om de virtuele machine te kunnen draaien heb je VMware Workstation Player nodig. Dit is een gratis beschikbare applicatie.
 
-Download en installeer vmware player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
+Download en installeer VMware Workstation Player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
 
-Na het installeren en starten van VMWare player, is er onder "Mijn documenten" een folder aangemaakt genaamd "Virtual Machines". Download het bestand EMS30_vmware.zip dat te vinden is in het EMS30 Team onder Bestanden>Lesmateriaal en pak het uit in deze folder.
+Maak, indien nodig, onder "Mijn documenten" een folder aan genaamd "Virtual Machines". Download het bestand "EMS30_vmware.zip" dat te vinden is in het EMS30 Team onder "Bestanden>Lesmateriaal" en pak het uit in deze folder.
 
-Start VMWare player en ga naar Open. Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx 
+Start VMware Workstation Player en klik op "Open a Virtual Machine". Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx 
 
 ## 2.1. Instellingen voor VM
-Voor de nieuwe VM zul je wat instellingen moeten aanpassen.
+Voor de nieuwe VM zul je wat instellingen moeten aanpassen. Klik op "Edit virtual machine settings".
 
 ![](figs/vm_settings.jpg)
 
-- Geheugen voor de VM kun je het beste op de helft van je laptop geheugen instellen.
-- Aantal processor cores mag gelijk zijn aan het aantal cores wat je hebt (inclusief logische cores). Als je het niet zeker weet kun je dit ook in Task Manager zien, hierboven heeft mijn PC 16 "Logical processors" en zou ik dus de VM op 16 kunnen zetten.
-- Onder Options -> Shared Folders zou je "Folder Sharing" aan kunnen zetten. Dit stelt jou in staat een map op het OS te delen met de VM. Standaard kun je al bestanden kopiëren tussen het OS en de VM.
+- Geheugen voor de VM kun je het beste op de helft van het geheugen van jouw pc instellen.
+- Aantal processor cores mag gelijk zijn aan het aantal (logische) cores van jouw pc. Als je het niet zeker weet kun je dit ook in Task Manager zien. Zoals je hierboven kunt zien, heeft mijn pc 16 "Logical processors" en zou ik dus de VM op 16 processor cores kunnen zetten.
+- Onder Options -> Shared Folders zou je "Folder Sharing" aan kunnen zetten. Dit stelt jou in staat een map op het Host OS (Windows) te delen met de VM. Standaard kun je al bestanden kopiëren tussen het OS en de VM.
 
 # 3. Eerste keer starten
+Klik op "Play virtual machine". Klik, als het volgende window verschijnt op "I Copied It".
+
+![](figs/VMcopied.png)
+
 ## 3.1. Inloggen en schijfruimte vergroten
 Log in met gebruiker '**student**' en wachtwoord '**temppwd**'.
 Na de eerste keer inloggen zie je het volgende venster verschijnen:
