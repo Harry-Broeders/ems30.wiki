@@ -44,6 +44,17 @@ Als het "Enabled" zegt dan kun je meteen verder.
 - Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke pc anders, zoek het eventueel op in de handleiding van je pc.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
+## *1.4 WSL in combinatie met VMWare
+Weet je niet wat WSL is, dan kun je deze paragraaf overslaan. Mocht je WSL hebben geconfigureert dan zul je deze tijdelijk moeten uitzetten, of je gebruikt het bijvoorbeeld met een remote VS Code sessie.
+
+Om Windows Subsystem for Linux tijdelijk uit te zetten kun je het volgende commando in een windows shell met administratierechten uitvoeren:
+
+    bcdedit.exe /set hypervisorlaunchtype off
+
+Na een reboot kun je VMWare gebruiken met hardwarematige versnelling. Wanneer je WSL weer wilt kunnen gebruiken in plaats van VMWare kun je het volgende commando uitvoeren en weer herstarten.
+
+    bcdedit.exe /set hypervisorlaunchtype auto
+
 # 2. Installatie VMWare player en image
 Om de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een gratis beschikbare applicatie.
 
