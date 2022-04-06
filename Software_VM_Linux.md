@@ -45,7 +45,7 @@ Als het "Enabled" zegt dan kun je meteen verder.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
 # 2. Installatie VMWare player en image
-Op de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een gratis beschikbare applicatie.
+Om de virtuele machine te kunnen draaien heb je VMWare Player nodig. Dit is een gratis beschikbare applicatie.
 
 Download en installeer vmware player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
 
@@ -78,12 +78,11 @@ Selecteer binnen disks de 2e partitie en klik op resize
 
 ![](figs/vm_boot._disks_resize.jpg)
 
-Vergroot de partitie naar wens. Alle software is reeds geïnstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat enige extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op je eigen harde schijf. Druk uiteindelijk op "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
+Vergroot de partitie naar wens. Alle software is reeds geïnstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat enige extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op jouw eigen harde schijf. Druk uiteindelijk op "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
 
 ## 3.2. GIT opzetten
 
-Omdat GIT ook gebruikt wordt in dit vak is het verstandig dit op te zetten. Open een terminal (Windows toets, en zoek naar Terminal). Voer in de volgende twee commando's uit om aan te geven wie je bent.
-
+Omdat GIT ook gebruikt wordt in dit vak is het verstandig dit op te zetten. Open een terminal (Windows toets, en zoek naar Terminal). Voer de volgende twee commando's uit in de terminal om aan te geven wie je bent.
 
     $ git config --global user.name  "Daniel"
     $ git config --global user.email "versd@hogeschooldomein.nl"
@@ -98,7 +97,7 @@ Je hoeft slechts 2 commando's uit te voeren in de terminal
   
     $ ssh-keygen
 
-Druk op enter bij elke vraag en er wordt een nieuwe RSA sleutelpaar aangemaakt onder 
+Druk op enter bij elke vraag en er wordt een nieuw RSA sleutelpaar aangemaakt onder 
     /home/student/.ssh/
 De publieke sleutel kun je afdrukken met
 
@@ -131,4 +130,4 @@ Wanneer je de virtuele machine open hebt staan en je plugt een nieuw USB apparaa
 
 ![](figs/vmware_usb.jpg)
 
-De **host** is dan het OS van je laptop, waarschijnlijk Windows of MacOS. Voor bijvoorbeeld de Launchpad CC3220S moet je het USB apparaat doorkoppelen aan de Virtuele Machine zodat Code Composer Studio binnen de VM ook kan communiceren met de Launchpad.
+De **host** is dan het OS van je laptop, waarschijnlijk Windows of MacOS. Voor bijvoorbeeld de Launchpad CC3220S moet je het USB apparaat doorkoppelen aan de Virtuele Machine zodat Code Composer Studio binnen de VM ook kan communiceren met de Launchpad. Wanneer je het USB apparaat weer vrij wilt geven voor de host dan kun je dit doen met de rechtermuisknop op de icoontjes rechtsboven in je VMware venster.
