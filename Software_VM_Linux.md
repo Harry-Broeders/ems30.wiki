@@ -44,8 +44,8 @@ Als het "Enabled" zegt dan kun je meteen verder.
 - Ben je in de BIOS, zoek dan naar instellingen voor je CPU of Chipset. De weg naar de juiste instelling is bij elke pc anders, zoek het eventueel op in de handleiding van je pc.
 - Zet virtualisatie aan. Meestal heet het iets van VT-x, AMD-V, SVM, of Vanderpool. Als Intel VT-d of AMD IOMMU beschikbaar zijn kun je die ook aanzetten.
 
-## *1.4 WSL in combinatie met VMWare
-Weet je niet wat WSL is, dan kun je deze paragraaf overslaan. Mocht je WSL hebben geconfigureert dan zul je deze tijdelijk moeten uitzetten, of je gebruikt het bijvoorbeeld met een remote VS Code sessie.
+## 1.4 WSL in combinatie met VMWare
+Weet je niet wat WSL is, dan kun je deze paragraaf overslaan. Mocht je WSL hebben geconfigureert dan zul je deze tijdelijk moeten uitzetten.
 
 Om Windows Subsystem for Linux tijdelijk uit te zetten kun je het volgende commando in een windows shell met administratierechten uitvoeren:
 
@@ -84,23 +84,23 @@ Na de eerste keer inloggen zie je het volgende venster verschijnen:
 
 ![](figs/vm_boot.jpg)
 
-Je kunt op **Ignore** drukken. Het venster verschijnt omdat de image is geminimaliseerd voor distributie. Om meer ruimte vrij te maken kun je het volgende doen:
-Open het programma '**Disks**' door linksboven op Activities te drukken en te zoeken naar '**Disks**.
+Je kunt op '**Ignore**' drukken. Het venster verschijnt omdat de image is geminimaliseerd voor distributie. Om meer ruimte vrij te maken kun je het volgende doen:
+Open het programma '**Disks**' door linksboven op Activities te drukken en te zoeken naar '**Disks**'.
 
 ![](figs/vm_boot._disksjpg.jpg)
 
-Selecteer binnen disks de 2e partitie en klik op resize
+Selecteer binnen disks de tweede partitie en klik op 'Resize...'
 
 ![](figs/vm_boot._disks_resize.jpg)
 
-Vergroot de partitie naar wens. Alle software is reeds geïnstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat enige extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op jouw eigen harde schijf. Druk uiteindelijk op "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
+Vergroot de partitie naar wens. Alle software is reeds geïnstalleerd dus veel extra ruimte zul je niet nodig hebben. Bedenk wel dat de extra ruimte dat je vrij maakt ook daadwerkelijk wordt ingenomen op jouw eigen harde schijf. Druk uiteindelijk op de knop "**Resize**" en dan ben je klaar en kan **Disks** gesloten worden. 
 
-## 3.2. GIT opzetten
+## 3.2. Git opzetten
 
-Omdat GIT ook gebruikt wordt in dit vak is het verstandig dit op te zetten. Open een terminal (Windows toets, en zoek naar Terminal). Voer de volgende twee commando's uit in de terminal om aan te geven wie je bent.
+Omdat Git ook gebruikt wordt in dit vak is het noodzakelijk om dit op te zetten. Open een terminal (Windows toets, en zoek naar Terminal). Voer de volgende twee commando's uit in de terminal om aan te geven wie je bent.
 
-    $ git config --global user.name  "Daniel"
-    $ git config --global user.email "versd@hogeschooldomein.nl"
+    $ git config --global user.name "Jouw Naam"
+    $ git config --global user.email "studentnummer@hr.nl"
 
 Deze naam verschijnt dus bij elke commit op bitbucket.
 
@@ -118,24 +118,24 @@ De publieke sleutel kun je afdrukken met
 
     $ cat ~/.ssh/id_rsa.pub
 
-Kopieer de publieke sleutel en voeg deze toe aan je bitbucket account (Via Bitbucket.org > Personal Settings > SSH Keys )
+Kopieer de publieke sleutel en voeg deze toe aan je bitbucket account (Via [Bitbucket.org > Personal Settings > SSH Keys](https://bitbucket.org/account/settings/ssh-keys/))
 
 ![](figs/ssh_keygen.png)
 
-Plak de sleutel in het veld en druk op Add Key
+Plak de sleutel in het veld en druk op "Add Key".
 
 ![](figs/bitbucket_ssh.jpg)
 
 Dat is alles! Bij het vinden van de repository clone link vanuit bitbucket, kies je nu voor de SSH versie. 
 
-## 3.3. GIT gebruiken
-Je kunt nu eenvoudig in Eclipse een CCS de GIT view openen en een repository clonen door de SSH link in **URI** te plakken. Gebruikersnaam en wachtwoord is nu niet meer nodig.
+## 3.3. Git gebruiken
+Je kunt nu eenvoudig in Eclipse een CCS de Git view openen en een repository clonen door de SSH link in **URI** te plakken. Gebruikersnaam en wachtwoord is nu niet meer nodig.
 
 ![](figs/git_eclipse.png)
 
 # 4. Applicaties starten
 
-Je kunt met de windows knop op je toetsen board het **Activities** venster oproepen. Vanuit hier kun je zoeken, of simpelweg op het icoontje aan de onderkant drukken.
+Je kunt met de Windows-knop op je toetsenbord het **Activities** venster oproepen. Vanuit hier kun je zoeken, of simpelweg op het icoontje aan de onderkant drukken.
 
 ![](figs/overzicht.PNG.jpg)
 
@@ -145,4 +145,4 @@ Wanneer je de virtuele machine open hebt staan en je plugt een nieuw USB apparaa
 
 ![](figs/vmware_usb.jpg)
 
-De **host** is dan het OS van je laptop, waarschijnlijk Windows of MacOS. Voor bijvoorbeeld de Launchpad CC3220S moet je het USB apparaat doorkoppelen aan de Virtuele Machine zodat Code Composer Studio binnen de VM ook kan communiceren met de Launchpad. Wanneer je het USB apparaat weer vrij wilt geven voor de host dan kun je dit doen met de rechtermuisknop op de icoontjes rechtsboven in je VMware venster.
+De **host** is dan het OS van je pc, waarschijnlijk Windows of MacOS. Voor bijvoorbeeld de Launchpad CC3220S moet je het USB apparaat doorkoppelen aan de Virtuele Machine zodat Code Composer Studio binnen de VM ook kan communiceren met de Launchpad. Wanneer je het USB apparaat weer vrij wilt geven voor de host dan kun je dit doen met de rechtermuisknop op de icoontjes rechtsboven in je VMware venster.
