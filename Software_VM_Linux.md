@@ -19,6 +19,7 @@ Op de image heeft de docent de volgende dingen geinstalleerd:
 - Eclipse
 - Code Composer Studio
 - Visual Studio Code
+- Thonny
 - Valgrind, cppcheck en andere controle tools
 
 ## 2.2. Minimum eisen
@@ -51,15 +52,15 @@ Om Windows Subsystem for Linux tijdelijk uit te zetten kun je het volgende comma
 
     bcdedit.exe /set hypervisorlaunchtype off
 
-Na een reboot kun je VMWare gebruiken met hardwarematige versnelling. Wanneer je WSL weer wilt kunnen gebruiken in plaats van VMWare kun je het volgende commando uitvoeren en weer herstarten.
+Na een reboot kun je VirtualBox of VMWare gebruiken met hardwarematige versnelling. Wanneer je WSL weer wilt kunnen gebruiken in plaats van VirtualBox kun je het volgende commando uitvoeren en weer herstarten.
 
     bcdedit.exe /set hypervisorlaunchtype auto
 
-# 3. Virtual Box en image
+# 3. VirtualBox en image
 
-## 3.1. Installeren van Virtual Box
+## 3.1. Installeren van VirtualBox
 
-Download en installeer Virtual Box. Je kunt het pakket downloaden van 
+Download en installeer VirtualBox. Je kunt het pakket downloaden van 
 [hier]{https://www.virtualbox.org/wiki/Downloads}. Download beiden de **platform package** voor jouw os en de **Extension Pack**. Op het moment van schrijven is de versie 6.1.32.
 
 Installeer eerst de platform package welke virtual box zelf bevat. Wanneer de installatie klaar is je dubbelklikken op het gedownloade extension pack om deze te installeren.
@@ -83,7 +84,7 @@ Je ziet nu
 
 ![](figs/vbox_settingsjpg.jpg)
 
-Zorg ervoor dat de USB Controller op **USB 3.0 (xHCI) controller** wordt ingesteld. Als je de USB 2.0 en 3.0 opties niet ziet dan heb je het extension pack nog niet (goed) geinstalleerd.
+Zorg ervoor dat de USB Controller op **USB 3.0 (xHCI) controller** wordt ingesteld. Als je de USB 2.0 en 3.0 opties niet ziet dan heb je het extension pack nog niet (goed) geïnstalleerd.
 
 # 4. Eerste keer starten
 Klik op **Start**
