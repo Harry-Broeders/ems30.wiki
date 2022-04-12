@@ -158,6 +158,10 @@ Wanneer je een USB aparaat op de computer aansluit kun je deze koppelen aan de V
 # 7. Apendix
 
 ## 7.1. Installatie VMware Workstation Player en image
+Wanneer via Teams het scherm wordt overgegeven aan een ander persoon, is het bij VirtualBox mogelijk om ook binnen de VM dingen te doen. Bij VMWare is dit helaas niet het geval. Hierom raden de docenten het gebruik van VMWare af.
+
+Mochten er nou op jouw specifieke configuratie problemen zijn met VirtualBox, dan kun je VMWare alsnog proberen met deze instructies.
+ 
 Download en installeer VMware Workstation Player. Je kunt het [hier](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) downloaden.
 
 Maak, indien nodig, onder "Mijn documenten" een folder aan genaamd "Virtual Machines". Download het bestand "EMS30_vmware.zip" dat te vinden is in het EMS30 Team onder "Bestanden>Lesmateriaal" en pak het uit in deze folder.
