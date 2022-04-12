@@ -61,7 +61,7 @@ Na een reboot kun je VirtualBox of VMWare gebruiken met hardwarematige versnelli
 ## 3.1. Installeren van VirtualBox
 
 Download en installeer VirtualBox. Je kunt het pakket downloaden van 
-[hier]{https://www.virtualbox.org/wiki/Downloads}. Download beiden de **platform package** voor jouw os en de **Extension Pack**. Op het moment van schrijven is de versie 6.1.32.
+[https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads). Download beiden de **platform package** voor jouw os en de **Extension Pack**. Op het moment van schrijven is de versie 6.1.32.
 
 Installeer eerst de platform package welke virtual box zelf bevat. Wanneer de installatie klaar is je dubbelklikken op het gedownloade extension pack om deze te installeren.
 
