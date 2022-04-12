@@ -1,8 +1,8 @@
+[TOC]
+
 # 1. Software benodigd voor EMS30 kwartaal 4
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van een virtual machine waarin Linux draait waarop alle benodigde software al is geïnstalleerd. Op deze pagina wordt uitgelegd hoe je deze virtual machine installeert en gebruikt.
-
-[TOC]
 
 # 2. De image 
 De docent heeft een image opgesteld met alle benodigde software aanwezig in een Linux omgeving. 
@@ -161,4 +161,4 @@ Download en installeer VMware Workstation Player. Je kunt het [hier](https://www
 
 Maak, indien nodig, onder "Mijn documenten" een folder aan genaamd "Virtual Machines". Download het bestand "EMS30_vmware.zip" dat te vinden is in het EMS30 Team onder "Bestanden>Lesmateriaal" en pak het uit in deze folder.
 
-Start VMware Workstation Player en klik op "Open a Virtual Machine". Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx 
+Start VMware Workstation Player en klik op "Open a Virtual Machine". Navigeer naar de uitgepakte image en selecteer het bestand CSC10.vmx
