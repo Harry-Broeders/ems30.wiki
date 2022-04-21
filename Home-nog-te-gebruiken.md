@@ -19,6 +19,8 @@
 
 ## Informatie week 1 t/m 4
 
+## Tips en Tricks week 1 t/m 4
+
 ## Studiemateriaal week 5 t/m 8
 
 ## Planning week 5 t/m 8
