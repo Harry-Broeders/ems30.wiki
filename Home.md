@@ -46,10 +46,10 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home).
-- Als je bij het debuggen in Eclipse de melding "Can't find a source file at ...", dan kun je [hier](EclipsePathProblem.md) lezen hoe je dit kunt voorkomen.
-- Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
-- Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
+- Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
+- Informatie en voorbeelden over dynamische geheugenallocatie in C: [Dynamic Memory Allocation in C using malloc(), calloc(), free() and realloc()](https://www.geeksforgeeks.org/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/).
+- Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
 - Het testframework µUnit: https://nemequ.github.io/munit/.
 - Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
 - Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki). Hoe je die installeert, vind je [hier](cppcheclipse.md).
