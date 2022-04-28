@@ -18,8 +18,4 @@ Als je µUnit gebruikt onder Linux met behulp van Eclipse dan werken de breakpoi
 
 1. Kies de menuoptie Run, Debug Configurations...
 
-2. 
-
-
-
-Selecteer het tabblad Arguments en type bij Program arguments: `--no_fork`
+2. Selecteer het tabblad Arguments en type bij Program arguments: `--no_fork`
