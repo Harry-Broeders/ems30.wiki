@@ -1,4 +1,4 @@
-# Terminalprogramma in raw mode met kleur
+{:.no_toc}# Terminalprogramma in raw mode met kleur
 
 Een C-programma dat in een terminal draait, werkt standaard in de zogenoemde cooked mode. In deze mode wordt de input pas doorgestuurd naar het programma als de gebruiker op enter heeft gedrukt. Dit geeft de gebruiker de kans om de input nog te corrigeren (bijvoorbeeld door Backspace te gebruiken) voordat het verwerkt wordt door het programma. In de meeste gevallen is dit handig, behalve als je wilt dat je programma meteen reageert zodra de gebruiker een toets indrukt. Om dit mogelijk te maken, moet je de terminal in de zogenoemde raw mode gebruiken. Hoe je dit doet is afhankelijk van het platform en het type terminal dat je gebruikt.
 
@@ -84,27 +84,32 @@ Om de MSYS2 terminal in raw mode te kunnen gebruiken maken we gebruik van het co
 
 int main()
 {
-   	setvbuf(stdout, NULL, _IONBF, 0);
+       setvbuf(stdout, NULL, _IONBF, 0);
     system("stty -icanon");
     system("stty -echo");
 
-	puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
+    puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
 
-	char c;
-	do
-	{
-		c = getchar();
+    char c;
+    do
+    {
+        c = getchar();
         printf(ANSI_COLOR_RED "0x%02x" ANSI_COLOR_RESET, c);
         putchar(c);
-	} while (c != '0');
-    
+    } while (c != '0');
+
     system("stty icanon");
     system("stty echo");
     return 0;
 }
 ```
-Het intypen van `Hallo<Enter>Wereld<Enter>` levert nu de volgende output op:
+
+Het intypen van `Hallo<Enter>Wereld<Enter>` levert de volgende output op:
 
 ![](RawTerminal06.png)
 
+## Terminal met gcc in Linux
 
+Het bovenstaande programma werkt ook prima in een Linux terminal. Het intypen van `Hallo<Enter>Wereld!<Enter>0` levert de volgende output op:
+
+![](RawTerminal07.png)
