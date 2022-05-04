@@ -84,7 +84,7 @@ Om de MSYS2 terminal in raw mode te kunnen gebruiken maken we gebruik van het co
 
 int main()
 {
-       setvbuf(stdout, NULL, _IONBF, 0);
+    setvbuf(stdout, NULL, _IONBF, 0);
     system("stty -icanon");
     system("stty -echo");
 
