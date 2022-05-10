@@ -10,30 +10,109 @@ Bijna alle terminalemulatieprogramma's ondersteunen deze ANSI/VT100 Escape Seque
 
 ## Eclipse met MinGW64 in Windows
 
-Windows beschikt over een (niet gestandaardiseerde) library om met raw mode input om te gaan: [conio](https://docs.microsoft.com/en-us/cpp/c-runtime-library/console-and-port-i-o) (Conslole Input/Output). In het onderstaande programma wordt de functie [`_getch()`](https://docs.microsoft.com/en-us/cpp/c-runtime-library/reference/getch-getwch) gebruikt om een ingetypt karakter meteen in te lezen.
+Windows beschikt over specifieke system calls om een terminal ANSI/VT100 mode te gebruiken: [The Console API](https://docs.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences). In het onderstaande programma wordt de functie [`ReadConsoleA()`](https://docs.microsoft.com/en-us/windows/console/readconsole) gebruikt om een ingetypt karakter meteen in te lezen.
 
 ```c
-#include <conio.h>
 #include <stdio.h>
+#include <stdbool.h>
+#include <windows.h>
 
 #define ANSI_COLOR_RED "\x1b[31m"
 #define ANSI_COLOR_RESET "\x1b[0m"
 
+static HANDLE hOut = NULL;
+static HANDLE hIn = NULL;
+static DWORD dwOriginalOutMode = 0;
+static DWORD dwOriginalInMode = 0;
+
+// Own implementation of getchar to circumvent known error in standard getchar https://github.com/microsoft/terminal/issues/8820
+int getchar()
+{
+    char c;
+    DWORD numRead;
+    if (!ReadConsoleA(hIn, &c, 1, &numRead, NULL) || numRead < 1)
+    {
+        return EOF;
+    }
+    return (int)c;
+}
+
+static bool set_terminal_in_VT_mode(void)
+{
+    // Set output mode to handle virtual terminal sequences
+    hOut = GetStdHandle(STD_OUTPUT_HANDLE);
+    if (hOut == INVALID_HANDLE_VALUE)
+    {
+        return false;
+    }
+    hIn = GetStdHandle(STD_INPUT_HANDLE);
+    if (hIn == INVALID_HANDLE_VALUE)
+    {
+        return false;
+    }
+
+    if (!GetConsoleMode(hOut, &dwOriginalOutMode))
+    {
+        return false;
+    }
+    if (!GetConsoleMode(hIn, &dwOriginalInMode))
+    {
+        return false;
+    }
+
+    if (!SetConsoleMode(hOut, ENABLE_VIRTUAL_TERMINAL_PROCESSING | ENABLE_PROCESSED_OUTPUT))
+    {
+        // Failed to set any VT mode, can't do anything here.
+        return false;
+    }
+
+    if (!SetConsoleMode(hIn, ENABLE_VIRTUAL_TERMINAL_INPUT /*| ENABLE_PROCESSED_INPUT*/ ))
+    {
+        // Failed to set VT input mode, can't do anything here.
+        return false;
+    }
+    return true;
+}
+
+static bool restore_terminal_mode(void)
+{
+    if (!SetConsoleMode(hOut, dwOriginalOutMode))
+    {
+        return false;
+    }
+
+    if (!SetConsoleMode(hIn, dwOriginalInMode))
+    {
+        return false;
+    }
+    return true;
+}
+
 int main()
 {
+    if (!set_terminal_in_VT_mode())
+    {
+        return -1;
+    }
+
     puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
 
     char c;
     do
     {
-        c = _getch();
+        c = getchar();
         printf(ANSI_COLOR_RED "0x%02x" ANSI_COLOR_RESET, c);
-        putchar(c);
         if (c == '\r')
         {
             putchar('\n'); // extra linefeed bij carriage return
         }
+        putchar(c);
     } while (c != '0');
+
+    if (!restore_terminal_mode())
+    {
+        return -1;
+    }
 
     return 0;
 }
@@ -47,11 +126,11 @@ Kies in het menu: Run > Debug Configurations... en selecteer vervolgens het tabb
 
 Nu verschijnt er een apart console window als de debugger wordt gestart, waarin de output verschijnt en de input ingetypt kan worden.
 
-Deze console biedt echter geen ondersteuning voor de ANSI/VT100 Escape Sequences. Het intypen van `Hallo<Enter>Wereld!` levert de volgende output op:
+Het intypen van `Hallo<Enter>Wereld<Enter>` levert de volgende output op:
 
 ![](RawTerminal01.png)
 
-Om de ANSI/VT100 Escape Sequences correct weer te geven moeten we een externe terminal in plaats van een extern console gebruiken. Om dit in te stellen klik je met je rechtermuisknop op de titelbalk van het window:
+In plaats van het externe console kun je ook een externe terminal gebruiken. Om dit in te stellen klik je met je rechtermuisknop op de titelbalk van het window:
 
 ![](RawTerminal02.png)
 
@@ -77,30 +156,65 @@ Om de MSYS2 terminal in raw mode te kunnen gebruiken maken we gebruik van het co
 
 ```c
 #include <stdio.h>
+#include <stdbool.h>
 #include <stdlib.h>
 
 #define ANSI_COLOR_RED "\x1b[31m"
 #define ANSI_COLOR_RESET "\x1b[0m"
 
+static bool set_terminal_in_VT_mode(void)
+{
+   	if (setvbuf(stdout, NULL, _IONBF, 0))
+   	{
+   		return false;
+   	}
+    if (system("stty -icanon"))
+    {
+    	return false;
+    }
+    if (system("stty -echo"))
+    {
+    	return false;
+    }
+	return true;
+}
+
+static bool restore_terminal_mode(void)
+{
+    if (system("stty icanon"))
+    {
+    	return false;
+    }
+    if (system("stty echo"))
+    {
+    	return false;
+    }
+    return true;
+}
+
 int main()
 {
-    setvbuf(stdout, NULL, _IONBF, 0);
-    system("stty -icanon");
-    system("stty -echo");
+	if (!set_terminal_in_VT_mode())
+	{
+		return -1;
+	}
 
-    puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
+	puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
 
-    char c;
-    do
-    {
-        c = getchar();
+	char c;
+	do
+	{
+		c = getchar();
         printf(ANSI_COLOR_RED "0x%02x" ANSI_COLOR_RESET, c);
         putchar(c);
-    } while (c != '0');
+	} while (c != '0');
+    
+	if (!restore_terminal_mode())
+	{
+		return -1;
+	}
 
-    system("stty icanon");
-    system("stty echo");
-    return 0;
+	return 0;
 }
 ```
 
