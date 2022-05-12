@@ -130,20 +130,6 @@ Het intypen van `Hallo<Enter>Wereld<Enter>` levert de volgende output op:
 
 ![](RawTerminal01.png)
 
-In plaats van het externe console kun je ook een externe terminal gebruiken. Om dit in te stellen klik je met je rechtermuisknop op de titelbalk van het window:
-
-![](RawTerminal02.png)
-
-Kies voor Eigenschappen:
-
-![](RawTerminal03.png)
-
-Selecteer Windows Terminal en start de debugger opnieuw.
-
-Het intypen van `Hallo<Enter>Wereld<Enter>` levert nu de volgende output op:
-
-![](RawTerminal04.png)
-
 ## Visual Studio Code met MinGW64 in Windows
 
 Als je het bovenstaande programma in VS Code runt of debugt, dan verschijnt de (correcte) uitvoer in het ingebouwde TERMINAL window van VS Code:
@@ -164,57 +150,57 @@ Om de MSYS2 terminal in raw mode te kunnen gebruiken maken we gebruik van het co
 
 static bool set_terminal_in_VT_mode(void)
 {
-   	if (setvbuf(stdout, NULL, _IONBF, 0))
-   	{
-   		return false;
-   	}
+       if (setvbuf(stdout, NULL, _IONBF, 0))
+       {
+           return false;
+       }
     if (system("stty -icanon"))
     {
-    	return false;
+        return false;
     }
     if (system("stty -echo"))
     {
-    	return false;
+        return false;
     }
-	return true;
+    return true;
 }
 
 static bool restore_terminal_mode(void)
 {
     if (system("stty icanon"))
     {
-    	return false;
+        return false;
     }
     if (system("stty echo"))
     {
-    	return false;
+        return false;
     }
     return true;
 }
 
 int main()
 {
-	if (!set_terminal_in_VT_mode())
-	{
-		return -1;
-	}
+    if (!set_terminal_in_VT_mode())
+    {
+        return -1;
+    }
 
-	puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
+    puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
 
-	char c;
-	do
-	{
-		c = getchar();
+    char c;
+    do
+    {
+        c = getchar();
         printf(ANSI_COLOR_RED "0x%02x" ANSI_COLOR_RESET, c);
         putchar(c);
-	} while (c != '0');
-    
-	if (!restore_terminal_mode())
-	{
-		return -1;
-	}
+    } while (c != '0');
 
-	return 0;
+    if (!restore_terminal_mode())
+    {
+        return -1;
+    }
+
+    return 0;
 }
 ```
 
