@@ -8,22 +8,22 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 [TOC]
 
-# Cursushandleiding
+## Cursushandleiding
 
 - [Cursushandleiding\_EMS30.pdf](Cursushandleiding/Cursushandleiding_EMS30.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS30_ebook.pdf) om online te bekijken.
 
-# Benodigde software
+## Benodigde software
 
 De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een groot aantal programma's. Een  installatiehandleiding vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
-# Benodigde hardware
+## Benodigde hardware
 
 Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
 
-# Week 1 t/m 4
+## Week 1 t/m 4
 
-## Planning week 1 t/m 4
+### Planning week 1 t/m 4
 
 Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel1.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel1.pdf).
 
@@ -37,13 +37,13 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 | [Week_3_les_2.pptx](Presentaties/Presentatie_EMS30_week_3_les_2.pptx) | [Week_3_les_2.pdf](Presentaties/Presentatie_EMS30_week_3_les_2.pdf) | Coding standards en static code analysis | [Opdrachten_Week_3_Les_2.pdf](Opdrachten/Opdrachten_Week_3_Les_2.pdf) | Programma uit presentatie: [foutje.c](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/Opdrachten/progs/cppcheck/foutje.c).                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |                                                                       |                                                                     |                                          | *Zie: eindopdracht week1 t/m 4*                                       | *In week 4 zijn er geen presentaties.*                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-## Eindopdracht week 1 t/m 4
+### Eindopdracht week 1 t/m 4
 
 [Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) 
 
 Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-## Informatie week 1 t/m 4
+### Informatie week 1 t/m 4
 
 - Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) en [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://hal.inria.fr/hal-02383654/document](https://hal.inria.fr/hal-02383654/document). In dit gratis boek kun je gedetailleerde informatie over C vinden.
@@ -63,15 +63,15 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 - Tool om documentatie te genereren vanuit de sourcecode: [http://www.doxygen.org](http://www.doxygen.org/).
 - Interessante marktstudie op het gebied van Embedded Systems: [EETimes_Embedded_2019_Embedded_Markets_Study.pdf](Documenten/EETimes_Embedded_2019_Embedded_Markets_Study.pdf).
 
-## Tips en Tricks week 1 t/m 4
+### Tips en Tricks week 1 t/m 4
 
 - [Tips bij het debuggen van een C-programma met in- en output functies in Eclipse](EclipseDebugInput.md).
 - [Tips bij het gebruiken van het testframework µUnit](munit.md).
 - Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md).
 
-# Week 1 t/m 4
+## Week 1 t/m 4
 
-## Studiemateriaal week 5 t/m 8
+### Studiemateriaal week 5 t/m 8
 
 Harry Broeders. Dictaat Objectgeoriënteerd Programmeren in C++. 1ste ed.
 Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](https://bitbucket.org/HR_ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
@@ -79,7 +79,7 @@ Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](http
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
 
-## Presentaties week 5 t/m 8
+### Presentaties week 5 t/m 8
 
 Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
 
@@ -94,13 +94,13 @@ Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [
 | [Week_8_les_1.pptx](Presentaties/Presentatie_EMS30_week_8_les_1.pptx) | [Week_8_les_1.pdf](Presentaties/Presentatie_EMS30_week_8_les_1.pdf) | UML use cases en klassediagram                    | *Zie: eindopdracht week5 t/m 8*                                       |
 | [Week_8_les_2.pptx](Presentaties/Presentatie_EMS30_week_8_les_2.pptx) | [Week_8_les_2.pdf](Presentaties/Presentatie_EMS30_week_8_les_2.pdf) | UML sequentie-, toestands- en activiteitendiagram | *Zie: eindopdracht week5 t/m 8*                                       |
 
-## Eindopdracht week 5 t/m 8
+### Eindopdracht week 5 t/m 8
 
 Eindopdracht_2.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 Eindopdracht_2_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-## Informatie week 5 t/m 8
+### Informatie week 5 t/m 8
 
 - Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
 - In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320](https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320).
