@@ -79,7 +79,7 @@ Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](http
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
 
-### Presentaties week 5 t/m 8
+### Planning week 5 t/m 8
 
 Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
 
