@@ -8,18 +8,20 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 [TOC]
 
-## Cursushandleiding
+# Cursushandleiding
 
 - [Cursushandleiding\_EMS30.pdf](Cursushandleiding/Cursushandleiding_EMS30.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS30_ebook.pdf) om online te bekijken.
 
-## Benodigde software
+# Benodigde software
 
 De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een groot aantal programma's. Een  installatiehandleiding vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
-## Benodigde hardware
+# Benodigde hardware
 
 Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
+
+# Week 1 t/m 4
 
 ## Planning week 1 t/m 4
 
@@ -66,6 +68,8 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 - [Tips bij het debuggen van een C-programma met in- en output functies in Eclipse](EclipseDebugInput.md).
 - [Tips bij het gebruiken van het testframework µUnit](munit.md).
 - Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md).
+
+# Week 1 t/m 4
 
 ## Studiemateriaal week 5 t/m 8
 
