@@ -69,7 +69,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 - [Tips bij het gebruiken van het testframework µUnit](munit.md).
 - Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md).
 
-## Week 1 t/m 4
+## Week 5 t/m 8
 
 ### Studiemateriaal week 5 t/m 8
 
