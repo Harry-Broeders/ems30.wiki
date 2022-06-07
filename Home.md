@@ -81,7 +81,7 @@ URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](htt
 
 ### Planning week 5 t/m 8
 
-Een overzicht van alle leerdoelen van week 5 t/m 7 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
+Een overzicht van alle leerdoelen van week 5 t/m 8 per les kun je hier vinden: [Opdrachten_Leerdoelen_Deel2.pdf](Opdrachten/Opdrachten_Leerdoelen_Deel2.pdf).
 
 | Powerpoint                                                            | Pdf                                                                 | Onderwerp                                         | Labopdrachten                                                         |
 | --------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------------------- |
