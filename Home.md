@@ -96,7 +96,7 @@ Een overzicht van alle leerdoelen van week 5 t/m 8 per les kun je hier vinden: [
 
 ### Eindopdracht week 5 t/m 8
 
-Eindopdracht_2.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
+[Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf)
 
 Eindopdracht_2_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
