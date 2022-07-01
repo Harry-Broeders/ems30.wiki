@@ -29,7 +29,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 Eindopdracht_2.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-[Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf)
+Eindopdracht_2_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ## Informatie week 5 t/m 8
 
