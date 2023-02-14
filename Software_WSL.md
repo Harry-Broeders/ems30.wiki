@@ -56,7 +56,7 @@ Er wordt verbinding gemaakt en een VSCode-server wordt onder de WSL instantie ge
 ![](figs/ems30_wsl/vscode_opening_wsl.png)
 
 ## Voorbeeldproject openen
-De bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS30". Klik op "OK"
+Het bovenste icoontje van de linker balk heet de "explorer". Dit is in feite de bestandsverkenner. Klik op "Open Folder" en ga naar "Opdrachten/Hallo_EMS30". Klik op "OK"
 
 ![](figs/ems30_wsl/vscode_open_folder.png)
 
