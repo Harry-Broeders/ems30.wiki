@@ -42,7 +42,7 @@ De makkelijkste weg om dit te installeren is via de windows package manager. Ope
 ![](figs/ems30_wsl/run_vscode.png)
 
 ## Extensies installeren
-VSCode werkt op basis van extensies. Installeer de remote extensie door eerst in de meest linker balk op het roostertje te klikken, vervolgens te zoeken naar `remote` en dan op install te klikken.
+VSCode werkt op basis van extensies. Installeer de remote extensie door eerst in de meest linker balk op het roostertje te klikken, vervolgens te zoeken naar `remote` en dan op install te klikken voor de 'Remote Development' extensie.
 
 ![](figs/ems30_wsl/vscode_install_remote_ext.png)
 
