@@ -5,7 +5,6 @@
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL).
 
 # 2. WSL installeren
-
 ## Stap 1 - Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
@@ -27,7 +26,6 @@ Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
 # VS Code installeren
-
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
 De makkelijkste weg om dit te installeren is via de windows package manager. Open een CMD venster zonder rechten en voer het volgende commando uit:
@@ -35,7 +33,6 @@ De makkelijkste weg om dit te installeren is via de windows package manager. Ope
 `winget install vscode`
 
 ![](figs/ems30_wsl/winget_install_vscode.png)
-
 ## Code openen
 
 ![](figs/ems30_wsl/run_vscode.png)
@@ -74,3 +71,5 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
+# WSL instantie verwijderen
+Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.
