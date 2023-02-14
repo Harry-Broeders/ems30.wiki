@@ -5,6 +5,9 @@
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL).
 
 # 2. WSL installeren
+## Stap 0 - Update Windows
+Zorg ervoor dat je Windows hebt geüpdatet tot de laatste versie via Windows Update. Deze instructies werken voor de laatste versie van Windows 10 en Windows 11.
+
 ## Stap 1 - Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
@@ -18,7 +21,7 @@ Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
 ## Stap 3 - EMS30 distributie installeren
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geinstalleerd. Dowload ems30_wsl.zip en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie.
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/EYBmd4pysftDjde2guqpGP0B2xtqPDMG4d24p3FFbuC6Fw?e=jsONsM) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
