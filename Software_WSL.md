@@ -13,6 +13,7 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 `wsl --install --no-distribution`
 
 ![](figs/ems30_wsl/wsl_install_cmd.png)
+
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
