@@ -29,7 +29,7 @@ Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
-Je kunt de gedownload zip en het backup.ext4.tar.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
+Je kunt de gedownload zip en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
 # VS Code installeren
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
