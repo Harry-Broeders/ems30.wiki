@@ -15,7 +15,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik van een groot aantal programma's. Een  installatiehandleiding vind je [hier](Software.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL. Een installatiehandleiding vind je [hier](Software_WSL.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Benodigde hardware
 
