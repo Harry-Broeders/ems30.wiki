@@ -2,7 +2,7 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2021-2022.**
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2022-2023.**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
 
@@ -15,7 +15,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL. Een installatiehandleiding vind je [hier](Software_WSL.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (Windows Subsystem for Linux). Een installatiehandleiding vind je [hier](Software_WSL.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Benodigde hardware
 
@@ -39,9 +39,9 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 
 ### Eindopdracht week 1 t/m 4
 
-[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf) 
+Eindopdracht_1.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
-[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)
+Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ### Informatie week 1 t/m 4
 
@@ -96,9 +96,9 @@ Een overzicht van alle leerdoelen van week 5 t/m 8 per les kun je hier vinden: [
 
 ### Eindopdracht week 5 t/m 8
 
-[Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf)
- 
-[Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf) ![](new.gif)
+Eindopdracht_2.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
+
+Eindopdracht_2_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ### Informatie week 5 t/m 8
 
