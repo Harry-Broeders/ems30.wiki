@@ -5,9 +5,6 @@
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL).
 
 # 2. WSL installeren
-## Stap 0 - Update Windows
-Zorg ervoor dat je Windows hebt geüpdatet tot de laatste versie via Windows Update. Deze instructies werken voor de laatste versie van Windows 10 en Windows 11.
-
 ## Stap 1 - Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
