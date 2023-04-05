@@ -73,5 +73,20 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
-# WSL instantie verwijderen
+## WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.
+
+# Software installeren binnen WSL
+De EMS30 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
+
+    $sudo pacman -Syu 
+
+Of als je dit al een tijd niet gedaan hebt is het verstandig eerst de keyring te updaten om de laatste keys binnen te halen met
+
+    $sudo pacman -Sy archlinux-keyring
+
+Elk ander programma kun je op dezelfde manier installeren. Om te zoeken kun je het volgende commando gebruiken:
+
+    $sudo pacman -Ss ikzoekiets
+
+Of je bekijkt de [wiki page van pacman](https://wiki.archlinux.org/title/Pacman). Sowieso is de Arch Linux wiki erg uitgebreid en kun je over vrijwel elk onderwerp wel iets vinden. 
