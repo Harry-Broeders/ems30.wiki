@@ -62,7 +62,7 @@ Bij het openen van nieuwe mappen zal VSCode altijd nagaan of je dit vertrouwt. J
 
 ![](figs/ems30_wsl/vscode_trust.png)
 
-CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`.
+CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
 
 ![](figs/ems30_wsl/cmake_config.png)
 
