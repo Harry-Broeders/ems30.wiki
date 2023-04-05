@@ -25,7 +25,7 @@ De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde soft
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren.
+Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren. Het wachtwoord van de gebruiker is "ems". 
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
