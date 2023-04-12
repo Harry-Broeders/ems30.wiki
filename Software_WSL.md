@@ -5,9 +5,6 @@
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL).
 
 # 2. WSL installeren
-## Stap 0 - Update Windows
-Zorg ervoor dat je Windows hebt geüpdatet tot de laatste versie via Windows Update. Deze instructies werken voor de laatste versie van Windows 10 en Windows 11.
-
 ## Stap 1 - Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
@@ -21,15 +18,15 @@ Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
 ## Stap 3 - EMS30 distributie installeren
-De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ee_8yqqp_K1BoWPxIegqa8IBqCIjX8CIR9-YncJ9RVQZ3A?e=kzrbue) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie.
+De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ee_8yqqp_K1BoWPxIegqa8IBqCIjX8CIR9-YncJ9RVQZ3A?e=kzrbue) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
 
-Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren.
+Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren. Het wachtwoord van de gebruiker is "ems". 
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
-Je kunt de gedownload zip en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
+Je kunt het gedownloade zipbestand en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
 # VS Code installeren
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
@@ -65,7 +62,7 @@ Bij het openen van nieuwe mappen zal VSCode altijd nagaan of je dit vertrouwt. J
 
 ![](figs/ems30_wsl/vscode_trust.png)
 
-CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`.
+CMake zal vragen welke toolkit je wilt gebruiken. Je kunt hier op de optie klikken met `Using compilers C = /usr/sbin/gcc`. Mocht het venstertje verdwijnen dan kun je op de onderste balk van VS Code op "No active kit" drukken.
 
 ![](figs/ems30_wsl/cmake_config.png)
 
@@ -76,5 +73,20 @@ Je kunt een breakpoint in main.c zetten en debuggen om te kijken of alles werkt 
 
 ![](figs/ems30_wsl/vscode_debugging.png)
 
-# WSL instantie verwijderen
+## WSL instantie verwijderen
 Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit kun je doen met behulp van het `EMS30.exe clean` commando in de map waar je de WSL instantie had geplaatst.
+
+# Software installeren binnen WSL
+De EMS30 distributie maakt gebruik van Arch Linux. De package manager van Arch Linux heet 'pacman'. Arch Linux maakt gebruik van een rolling release systeem. Dit betekent dat, in tegenstelling tot ubuntu, je vrijwel altijd up-to-date bent. Om alle packages (software) van het systeem bij te werken:
+
+    $sudo pacman -Syu 
+
+Of als je dit al een tijd niet gedaan hebt is het verstandig eerst de keyring te updaten om de laatste keys binnen te halen met
+
+    $sudo pacman -Sy archlinux-keyring
+
+Elk ander programma kun je op dezelfde manier installeren. Om te zoeken kun je het volgende commando gebruiken:
+
+    $sudo pacman -Ss ikzoekiets
+
+Of je bekijkt de [wiki page van pacman](https://wiki.archlinux.org/title/Pacman). Sowieso is de Arch Linux wiki erg uitgebreid en kun je over vrijwel elk onderwerp wel iets vinden.
