@@ -26,7 +26,7 @@ Je kunt controleren of het is gelukt door via het start menu "WSL" uit te voeren
 
 ![](figs/ems30_wsl/wsl_uitvoeren.png)
 
-Je kunt de gedownload zip en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
+Je kunt het gedownloade zipbestand en het backup.ext4.vhdx.gz bestand verwijderen om meteen wat schijfruimte vrij te geven.
 # VS Code installeren
 We zullen als IDE Visual Studio Code gaan gebruiken. Dit is een super aanpasbaar programma wat voor vele doeleinden kan worden gebruikt. Van Python en C tot Rust op microcontrollers. VS Code heeft standaard ook de optie om gekoppeld te worden aan de WSL instantie. Dit gaan we dan ook doen.
 
@@ -89,4 +89,4 @@ Elk ander programma kun je op dezelfde manier installeren. Om te zoeken kun je h
 
     $sudo pacman -Ss ikzoekiets
 
-Of je bekijkt de [wiki page van pacman](https://wiki.archlinux.org/title/Pacman). Sowieso is de Arch Linux wiki erg uitgebreid en kun je over vrijwel elk onderwerp wel iets vinden. 
+Of je bekijkt de [wiki page van pacman](https://wiki.archlinux.org/title/Pacman). Sowieso is de Arch Linux wiki erg uitgebreid en kun je over vrijwel elk onderwerp wel iets vinden.
