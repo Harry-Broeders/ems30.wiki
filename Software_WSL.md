@@ -1,15 +1,15 @@
 [TOC]
 
-# 1. Software benodigd voor EMS30 kwartaal 4
+# Software benodigd voor EMS30 kwartaal 4
 
 De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van Windows Subsystem for Linux (WSL).
 
-# 2. WSL installeren
-## Stap 1 - Open een CMD venster met administratierechten:
+# WSL installeren
+## Open een CMD venster met administratierechten:
 
 ![](figs/ems30_wsl/cmd_admin.png)
 
-## Stap 2 - Voer het volgende commando uit:
+## Voer het volgende commando uit:
 `wsl --install --no-distribution`
 
 ![](figs/ems30_wsl/wsl_install_cmd.png)
@@ -17,7 +17,7 @@ De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik
 Als er om administratie rechten wordt gevraagd kun je deze accepteren.
 `Start de computer nu opnieuw op.`
 
-## Stap 3 - EMS30 distributie installeren
+## EMS30 distributie installeren
 De docent heeft een image gemaakt op basis van Arch Linux waar de benodigde software op is geïnstalleerd. Download [ems30_wsl.zip](https://hrnl-my.sharepoint.com/:u:/g/personal/versd_hr_nl/Ee_8yqqp_K1BoWPxIegqa8IBqCIjX8CIR9-YncJ9RVQZ3A?e=kzrbue) en pak deze uit naar bijvoorbeeld `c:\ems30_wsl\` of `%HOMEPATH%`. De hele WSL machine zal zich in deze map bevinden. Voer het `ems30_registreren` script uit door erop te dubbelklikken, dit installeert de ESM30 distributie. Dit kan even duren dus heb geduld.
 
 ![](figs/ems30_wsl/ems30_registreren.png)
