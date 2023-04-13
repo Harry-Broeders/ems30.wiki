@@ -51,12 +51,13 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home).
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
+- Documentatie van CMake: [CMake](https://cmake.org/documentation/).
 - Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
 - Informatie en voorbeelden over dynamische geheugenallocatie in C: [Dynamic Memory Allocation in C using malloc(), calloc(), free() and realloc()](https://www.geeksforgeeks.org/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/).
 - Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
-- Het testframework µUnit: https://nemequ.github.io/munit/.
-- Een statische analyse tool voor C/C++ code, standaard opgenomen in de Eclipse CDT: [Codan](https://wiki.eclipse.org/CDT/designs/StaticAnalysis).
-- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Eclipse beschikbaar: [cppcheclipse](https://github.com/kwin/cppcheclipse/wiki). Hoe je die installeert, vind je [hier](cppcheclipse.md).
+- Plugin voor het gebruik van gitflow in Visual Studio Code: [Gitflow](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow).
+- Het testframework Catch2 dat we gebruiken met CTest: [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md).
+- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Visual Studio Code beschikbaar: [cppcheclipse](https://marketplace.visualstudio.com/items?itemName=NathanJ.cppcheck-plugin). Deze is al geïnstalleerd in WSL:EMS30.
 - Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
@@ -65,9 +66,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ### Tips en Tricks week 1 t/m 4
 
-- [Tips bij het debuggen van een C-programma met in- en output functies in Eclipse](EclipseDebugInput.md).
-- [Tips bij het gebruiken van het testframework µUnit](munit.md).
-- Als je niet steeds de sourcefiles wilt selecteren als je gcov gebruikt vanuit Eclipse, klik dan [hier](gcoveclipse.md).
+- ...
 
 ## Week 5 t/m 8
 
