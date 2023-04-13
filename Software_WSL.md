@@ -80,10 +80,12 @@ Na afloop van dit vak wil je misschien de instantie van je computer halen. Dit k
 Bij EMS10 en EMS20 heb je al gebruik gemaakt van Code Composer Studio (CCS) van Texas Instruments om de [EXP430G2ET LaunchPad](https://www.ti.com/tool/MSP-EXP430G2ET) en de [CC3220S LaunchPad](https://www.ti.com/tool/CC3220S-LAUNCHXL) te programmeren. Deze Launchpads gaan je bij EMS30 ook weer gebruiken. We raden je aan om de laatste versie van CCS en van de SimpleLink CC32XX SDK te installeren.
 
 Deze kun je downloaden van de TI website:
-- [CCS 12.3](https://dr-download.ti.com/software-development/ide-configuration-compiler-or-debugger/MD-J1VdearkvK/12.3.0/CCS12.3.0.00005_win64.zip)
-- [SimpleLink CC32XX SDK 6.10](https://dr-download.ti.com/secure/software-development/software-development-kit-sdk/MD-4ToVOKXiZP/6.10.00.05/simplelink_cc32xx_sdk_6_10_00_05.exe)
+ 
+ - [CCS 12.3](https://dr-download.ti.com/software-development/ide-configuration-compiler-or-debugger/MD-J1VdearkvK/12.3.0/CCS12.3.0.00005_win64.zip)
+ - [SimpleLink CC32XX SDK 6.10](https://dr-download.ti.com/secure/software-development/software-development-kit-sdk/MD-4ToVOKXiZP/6.10.00.05/simplelink_cc32xx_sdk_6_10_00_05.exe)
 
 De installatie wijst grotendeels zichzelf. Kies bij het installeren van CCS voor een *Custom Installation* en installeer alleen de volgende componenten:
+
 - MSP430 ultra-low power MCUs;
 - Simplelink Wi-Fi CC32XX Wireless MCUs.
 
