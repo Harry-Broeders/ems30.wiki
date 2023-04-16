@@ -67,6 +67,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 ### Tips en Tricks week 1 t/m 4
 
 - [Git opzetten in WSL-distributie.](Software_WSL_git.md)
+- Gebruik deze .gitignore file om je Git repository 'schoon' te houden: [.gitignore](gitignore/.gitignore).
 - ...
 
 ## Week 5 t/m 8
