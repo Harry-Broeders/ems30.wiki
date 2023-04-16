@@ -66,6 +66,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
 ### Tips en Tricks week 1 t/m 4
 
+- [Git opzetten in WSL-distributie.](Software_WSL_git.md)
 - ...
 
 ## Week 5 t/m 8
