@@ -69,7 +69,9 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 ### Tips en Tricks week 1 t/m 4
 
 - [Git opzetten in WSL-distributie.](Software_WSL_git.md)
-- Gebruik deze .gitignore file om je Git repository 'schoon' te houden: [.gitignore](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/gitignore/.gitignore).
+- Gebruik deze .gitignore file in Visual Studio Code projecten om je Git repository 'schoon' te houden: [.gitignore](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/gitignore_VSCode/.gitignore).
+- - Gebruik deze .gitignore file in Code Composer Studio projecten om je Git repository 'schoon' te houden: [.gitignore](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/gitignore_CCS/.gitignore).
+
 - ...
 
 ## Week 5 t/m 8
