@@ -60,7 +60,7 @@ Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
     - Zie ook filmpjes over het gebruik van Git in CCS op de [PEE20 wiki](https://bitbucket.org/HR_ELEKTRO/pee20/wiki/Home)
 - Plugin voor het gebruik van gitflow in Visual Studio Code: [Gitflow](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow).
 - Het testframework Catch2 dat we gebruiken met CTest: [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md).
-- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Visual Studio Code beschikbaar: [cppcheclipse](https://marketplace.visualstudio.com/items?itemName=NathanJ.cppcheck-plugin). Deze is al geïnstalleerd in WSL:EMS30.
+- Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Visual Studio Code beschikbaar: [Cppcheck Plug-in](https://marketplace.visualstudio.com/items?itemName=NathanJ.cppcheck-plugin). Deze is al geïnstalleerd in WSL:EMS30.
 - Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
 - De [SEI](https://www.securecoding.cert.org) CERT C Coding Standard kun je [hier](Documenten/SEI CERT C Coding Standard 2016-v01.pdf) vinden.
