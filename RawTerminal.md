@@ -8,6 +8,72 @@ Bijna alle terminalemulatieprogramma's ondersteunen deze ANSI/VT100 Escape Seque
 
 [TOC]
 
+## Visual Studio Code terminal met WSL
+
+Om de Visual Studio Code terminal onder WSL in raw mode te kunnen gebruiken maken we gebruik van de termio library [`termio`](https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/termios.h.html). In het onderstaande [programma](raw_terminal.c) maken we gebruik van de functies [`tcgetattr()`](https://pubs.opengroup.org/onlinepubs/9699919799/functions/tcgetattr.html) en [`tcsetattr`](https://pubs.opengroup.org/onlinepubs/9699919799/functions/tcsetattr.html) om de terminal in het begin van het programma in raw mode en aan het einde van het programma weer in cooked mode te zetten. We kunnen dan de standaardfunctie [`getchar()`](https://pubs.opengroup.org/onlinepubs/9699919799/) gebruiken om een ingetypt karakter meteen in te lezen.
+
+```c
+#include <stdio.h>
+#include <stdbool.h>
+#include <termios.h>
+
+#define ANSI_COLOR_RED "\x1b[31m"
+#define ANSI_COLOR_RESET "\x1b[0m"
+
+static struct termios term;
+
+static bool set_terminal_in_VT_mode(void)
+{
+    if (tcgetattr(0, &term) != 0) return false;
+    struct termios raw = term;
+    raw.c_lflag &= ~ICANON; // disable buffered I/O
+    raw.c_lflag &= ~ECHO; // disable echo mode
+    return tcsetattr(0, TCSANOW, &raw) == 0;
+}
+
+static bool restore_terminal_mode(void)
+{
+    return tcsetattr(0, TCSANOW, &term) == 0;
+}
+
+int main()
+{
+    if (!set_terminal_in_VT_mode())
+    {
+        perror(NULL);
+        return -1;
+    }
+    
+    puts("Type charakters (de ASCII code van elk karakter wordt voor het karakter in het rood geprint) (0 om te stoppen):");
+
+    char c;
+    do
+    {
+        c = getchar();
+        printf(ANSI_COLOR_RED "0x%02x" ANSI_COLOR_RESET, c);
+        putchar(c);
+    } while (c != '0');
+
+    if (!restore_terminal_mode())
+    {
+        perror(NULL);
+        return -1;
+    }
+
+    return 0;
+}
+```
+
+Het intypen van `Hallo<Enter>Wereld<Enter>0` levert de volgende output op:
+
+![](RawTerminal08.png)
+
+## Terminal met gcc in Linux
+
+Het bovenstaande programma werkt ook prima in een Linux terminal. Het intypen van `Hallo<Enter>Wereld!<Enter>0` levert de volgende output op:
+
+![](RawTerminal07.png)
+
 ## Eclipse met MinGW64 in Windows
 
 Windows beschikt over specifieke system calls om een terminal ANSI/VT100 mode te gebruiken: [The Console API](https://docs.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences). In het onderstaande programma wordt de functie [`ReadConsoleA()`](https://docs.microsoft.com/en-us/windows/console/readconsole) gebruikt om een ingetypt karakter meteen in te lezen.
@@ -130,6 +196,20 @@ Het intypen van `Hallo<Enter>Wereld<Enter>` levert de volgende output op:
 
 ![](RawTerminal01.png)
 
+In **Windows 11** kun je in plaats van het externe console kun je ook een externe terminal gebruiken. Om dit in te stellen klik je met je rechtermuisknop op de titelbalk van het window:
+
+![](RawTerminal02.png)
+
+Kies voor Eigenschappen:
+
+![](RawTerminal03.png)
+
+Selecteer Windows Terminal en start de debugger opnieuw.
+
+Het intypen van `Hallo<Enter>Wereld<Enter>` levert nu de volgende output op:
+
+![](RawTerminal04.png)
+
 ## Visual Studio Code met MinGW64 in Windows
 
 Als je het bovenstaande programma in VS Code runt of debugt, dan verschijnt de (correcte) uitvoer in het ingebouwde TERMINAL window van VS Code:
@@ -207,9 +287,3 @@ int main()
 Het intypen van `Hallo<Enter>Wereld<Enter>` levert de volgende output op:
 
 ![](RawTerminal06.png)
-
-## Terminal met gcc in Linux
-
-Het bovenstaande programma werkt ook prima in een Linux terminal. Het intypen van `Hallo<Enter>Wereld!<Enter>0` levert de volgende output op:
-
-![](RawTerminal07.png)
