@@ -39,7 +39,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 
 ### Eindopdracht week 1 t/m 4
 
-Eindopdracht_1.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
+[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf)
 
 Eindopdracht_1_Herk.pdf met bijbehorend Nakijkmodel.pdf *... volgt nog ...*
 
