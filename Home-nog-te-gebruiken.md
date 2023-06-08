@@ -13,7 +13,7 @@
 
 ## Eindopdracht week 1 t/m 4
 
-[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf)
+[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) ![](new.gif)
 
 ## Informatie week 1 t/m 4
 
@@ -25,7 +25,7 @@
 
 ## Eindopdracht week 5 t/m 8
 
-[Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf)
+[Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf) ![](new.gif)
  
 [Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf) ![](new.gif)
 
