@@ -39,9 +39,7 @@ Een overzicht van alle leerdoelen van week 1 t/m 4 per les kun je hier vinden: [
 
 ### Eindopdracht week 1 t/m 4
 
-[Eindopdracht_1.pdf](Opdrachten/Eindopdracht_1.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1.pdf)
-
-[Eindopdracht_1_Herk.pdf](Opdrachten/Eindopdracht_1_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_1_Herk.pdf) ![](new.gif)
+Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 
 ### Informatie week 1 t/m 4
 
@@ -102,9 +100,7 @@ Een overzicht van alle leerdoelen van week 5 t/m 8 per les kun je hier vinden: [
 
 ### Eindopdracht week 5 t/m 8
 
-[Eindopdracht_2.pdf](Opdrachten/Eindopdracht_2.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2.pdf)
-
-[Eindopdracht_2_Herk.pdf](Opdrachten/Eindopdracht_2_Herk.pdf) met bijbehorend [Nakijkmodel.pdf](Opdrachten/Nakijkmodel_eindopdracht_2_Herk.pdf) ![](new.gif)
+Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 
 ### Informatie week 5 t/m 8
 
