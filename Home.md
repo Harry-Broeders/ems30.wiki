@@ -2,7 +2,7 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2022-2023.**
+**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en is vervangen door [EMS31](https://bitbucket.org/HR_ELEKTRO/ems31/wiki/Home)**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
 
