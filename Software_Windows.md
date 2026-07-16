@@ -1,12 +1,12 @@
 # Software benodigd voor EMS30 kwartaal 4
 
-De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van een [virtual machine waarin Linux draait waarop alle benodigde software al is geïnstalleerd](Software_VM_Linux.md). 
+De opdrachten moeten thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een groot aantal programma's. De eenvoudigste manier om dit te doen is door gebruik te maken van een [virtual machine waarin Linux draait waarop alle benodigde software al is geïnstalleerd](Software_VM_Linux). 
 
 Als je dat niet kunt (vanwege de capaciteiten van je pc) of wilt, dan kun je ook alle losse tools zelf onder Windows installeren. Op deze pagina staat uitgelegd hoe je dat kunt doen.
 
 ## Code Composer Studio
 
-Deze Integrated Development Enviroment (IDE) zullen we gebruiken om software te ontwikkelen voor de CC3220S Launchpad en de EXP430G2 LaunchPad. Deze IDE heb je ook al gebruikt bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) en [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home). We gaan ervan uit dat deze software al op je pc is geïnstalleerd. Zo niet dan dan verwijzen we je naar de [installatiehandleiding van EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/installatie_software.md).
+Deze Integrated Development Enviroment (IDE) zullen we gebruiken om software te ontwikkelen voor de CC3220S Launchpad en de EXP430G2 LaunchPad. Deze IDE heb je ook al gebruikt bij [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home). We gaan ervan uit dat deze software al op je pc is geïnstalleerd. Zo niet dan dan verwijzen we je naar de [installatiehandleiding van EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/installatie_software).
 
 ## SourceTree of git for Windows
 

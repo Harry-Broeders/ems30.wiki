@@ -1,12 +1,10 @@
 # EMS30 - Embedded Systems 3
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt het studiemateriaal voor de cursus "EMS30 - Embedded Systems 3" te verspreiden.
+Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt het studiemateriaal voor de *niet meer bestaande* cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
-**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en is vervangen door [EMS31](https://bitbucket.org/HR_ELEKTRO/ems31/wiki/Home)**
+**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en is vervangen door [EMS3](https://github.com/HR-ELEKTRO/ems3/wiki)**
 
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems30/issues) aan.
-
-[TOC]
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/Harry-Broeders/ems30/issues) aan.
 
 ## Cursushandleiding
 
@@ -15,11 +13,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Benodigde software
 
-De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (Windows Subsystem for Linux). Een installatiehandleiding vind je [hier](Software_WSL.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (Windows Subsystem for Linux). Een installatiehandleiding vind je [hier](Software_WSL). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Benodigde hardware
 
-Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
+Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://github.com/HR-ELEKTRO/ems1   /wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
 
 ## Week 1 t/m 4
 
@@ -43,11 +41,11 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 
 ### Informatie week 1 t/m 4
 
-- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Home) en [EMS20](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Home).
+- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://hal.inria.fr/hal-02383654/document](https://hal.inria.fr/hal-02383654/document). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
-- Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home).
+- Een dictaat over C waar nog aan wordt gewerkt vind je hier: [De programmeertaal C – een overzicht](https://github.com/HR-ELEKTRO/cprog/wiki/Home).
 - Documentatie van make: [make.html](https://www.gnu.org/software/make/manual/make.html).
 - Documentatie van CMake: [CMake](https://cmake.org/documentation/).
 - Lijst met datastructuren op Wikipedia: [List_of_data_structures](https://en.wikipedia.org/wiki/List_of_data_structures).
@@ -55,9 +53,9 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 - Animatie van verschillende datastructuren: [Visual Algorithms](https://visualgo.net/en).
 * Gebruik van Git in Visual Studio Code: [Git in Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/overview).
 - Gebruik van Git in Code Composer Studio: [Git in Code Composer Studio](https://software-dl.ti.com/ccs/esd/documents/sdto_ccs_git-with-ccs.html).
-    - Zie ook filmpjes over het gebruik van Git in CCS op de [PEE20 wiki](https://bitbucket.org/HR_ELEKTRO/pee20/wiki/Home)
+    - Zie ook filmpjes over het gebruik van Git in CCS op de [PEE20 wiki](https://github.com/HR-ELEKTRO/pee2/wiki/Home)
 - Plugin voor het gebruik van gitflow in Visual Studio Code: [Gitflow](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow).
-- Het testframework Catch2 dat we gebruiken met CTest: [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md).
+- Het testframework Catch2 dat we gebruiken met CTest: [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial).
 - Een statische analyse tool voor C/C++ code: [Cppcheck](http://cppcheck.sourceforge.net/). Er is ook een plug-in voor Visual Studio Code beschikbaar: [Cppcheck Plug-in](https://marketplace.visualstudio.com/items?itemName=NathanJ.cppcheck-plugin). Deze is al geïnstalleerd in WSL:EMS30.
 - Informatie over de MISRA standaard kun je vinden op: [MISRA](https://www.misra.org.uk/).
 - De Embedded-C-Coding-Standard van de [Barr Group](https://barrgroup.com) kun je [hier](Documenten/Barr_Group_2018_Embedded_C_Coding_Standard.pdf) vinden.
@@ -68,7 +66,7 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 ### Tips en Tricks week 1 t/m 4
 
 - Plug-in om samen te werken binnen Visual Code Studio: [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare).
-- [Git opzetten in WSL-distributie.](Software_WSL_git.md)
+- [Git opzetten in WSL-distributie.](Software_WSL_git)
 - Gebruik deze .gitignore file in Visual Studio Code projecten om je Git repository 'schoon' te houden: [.gitignore](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/gitignore_VSCode/.gitignore).
 - Gebruik deze .gitignore file in Code Composer Studio projecten om je Git repository 'schoon' te houden: [.gitignore](https://bitbucket.org/HR_ELEKTRO/ems30/raw/master/gitignore_CCS/.gitignore).
 - ...
@@ -78,7 +76,7 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 ### Studiemateriaal week 5 t/m 8
 
 Harry Broeders. Dictaat Objectgeoriënteerd Programmeren in C++. 1ste ed.
-Hogeschool Rotterdam, 2020. URL: [https://bitbucket.org/HR_ELEKTRO/cppprog](https://bitbucket.org/HR_ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
+Hogeschool Rotterdam, 2020. URL: [https://github.com/HR-ELEKTRO/cppprog](https://github.com/HR-ELEKTRO/cppprog). Dit dictaat wordt gebruikt bij de introductie in C++.
 
 Joost Vennekens. Objectgericht ontwerpen. 1ste ed. De Nayer instituut, 2011.
 URL: [https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf](https://people.cs.kuleuven.be/%7Ejoost.vennekens/DN/OO-UML-cursus.pdf). Dit dictaat wordt gebruikt bij de introductie in UML.
@@ -106,6 +104,6 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 
 - Op embedded.com verscheen in april 2020 een artikel waarin wordt betoogd dat het *nu* tijd is om over te stappen van C naar C++ voor het schrijven van embedded code: [https://www.embedded.com/3-reasons-to-transition-from-c-to-c/](https://www.embedded.com/3-reasons-to-transition-from-c-to-c/).
 - In juni 2020 heeft Bjarne Stroustrup een artikel geschreven waarin hij de ontwikkelening van C++ beschijft tussen 2006 en 2020. Het eerste deel is vooral interessant voor mensen die van geschiedenis houden, maar daarna beschrijft hij de verandereningen in C++20 (die nog niet in het dictaat zijn opgenomen) en geeft hij een beeld van de toekomst van C++: [https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320](https://dl-acm-org.ezproxy.hro.nl/doi/10.1145/3386320).
-- De styleguide die wij gebruiken bij het schrijven van C++ code kun je hier vinden: [https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).
+- De styleguide die wij gebruiken bij het schrijven van C++ code kun je hier vinden: [https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines).
 - Gratis boek: A Complete Guide to Standard C++ Algorithms: [https://github.com/HappyCerberus/book-cpp-algorithms](https://github.com/HappyCerberus/book-cpp-algorithms).
 - Software waarmee je UML-diagrammen kunt ontwikkelen: [https://www.visual-paradigm.com/](https://www.visual-paradigm.com/). Je kunt gebruik maken van een 30 dagen license of van de gratis [community edition](https://www.visual-paradigm.com/editions/community/).

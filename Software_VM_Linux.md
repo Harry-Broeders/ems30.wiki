@@ -35,7 +35,7 @@ Druk op CTRL+SHIFT+ESC om task manager te openen.
 
 ![](figs/taskmgr.jpg)
 
-Als het kopje "Virtualization" mist dan ondersteunt je CPU geen virtualisatie en zul je [Windows moeten gebruiken en alle software zelf los moeten installeren](Software_Windows.md).
+Als het kopje "Virtualization" mist dan ondersteunt je CPU geen virtualisatie en zul je [Windows moeten gebruiken en alle software zelf los moeten installeren](Software_Windows).
 Mocht het "Disabled" zeggen dan zul je in je BIOS virtualisatie aan moeten zetten. 
 Als het "Enabled" zegt dan kun je meteen verder.
 
