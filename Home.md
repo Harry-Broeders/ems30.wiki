@@ -1,6 +1,6 @@
 # EMS30 - Embedded Systems 3
 
-Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt het studiemateriaal voor de *niet meer bestaande* cursus "EMS30 - Embedded Systems 3" te verspreiden.
+Deze repository was bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt het studiemateriaal voor de *niet meer bestaande* cursus "EMS30 - Embedded Systems 3" te verspreiden.
 
 **Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2022-2023 gegeven en is vervangen door [EMS3](https://github.com/HR-ELEKTRO/ems3/wiki)**
 
