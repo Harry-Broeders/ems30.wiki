@@ -6,7 +6,7 @@ Als je dat niet kunt (vanwege de capaciteiten van je pc) of wilt, dan kun je ook
 
 ## Code Composer Studio
 
-Deze Integrated Development Enviroment (IDE) zullen we gebruiken om software te ontwikkelen voor de CC3220S Launchpad en de EXP430G2 LaunchPad. Deze IDE heb je ook al gebruikt bij [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home). We gaan ervan uit dat deze software al op je pc is geïnstalleerd. Zo niet dan dan verwijzen we je naar de [installatiehandleiding van EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/installatie_software).
+Deze Integrated Development Enviroment (IDE) zullen we gebruiken om software te ontwikkelen voor de CC3220S Launchpad en de EXP430G2 LaunchPad. Deze IDE heb je ook al gebruikt bij [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/Harry-Broeders/ems20/wiki/Home). We gaan ervan uit dat deze software al op je pc is geïnstalleerd. Zo niet dan dan verwijzen we je naar de [installatiehandleiding van EMS20](https://github.com/Harry-Broeders/ems20/wiki/installatie_software).
 
 ## SourceTree of git for Windows
 

@@ -17,7 +17,7 @@ De opdrachten worden thuis op een pc uitgevoerd. We maken daarbij gebruik WSL (W
 
 ## Benodigde hardware
 
-Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://github.com/HR-ELEKTRO/ems1   /wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
+Naast je eigen pc maak je ook gebruik van  de MSP430G2 Launchpad die je ook al bij [EMS10](https://github.com/HR-ELEKTRO/ems1   /wiki/Home) hebt gebruikt en de CC3220S Launchpad die je ook al bij [EMS20](https://github.com/Harry-Broeders/ems2/wiki/Home) hebt gebruikt. Beide zijn, indien nodig, te koop in de winkel op Academie Plein.
 
 ## Week 1 t/m 4
 
@@ -41,7 +41,7 @@ Deze eindopdrachten zijn niet meer relevant en daarom niet meer beschikbaar.
 
 ### Informatie week 1 t/m 4
 
-- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/HR-ELEKTRO/ems2/wiki/Home).
+- Informatie over Python, C, de EXP430G2 LaunchPad en de CC3220S Launchpad kun je vinden op de wiki's van [EMS10](https://github.com/HR-ELEKTRO/ems1/wiki/Home) en [EMS20](https://github.com/Harry-Broeders/ems2/wiki/Home).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://hal.inria.fr/hal-02383654/document](https://hal.inria.fr/hal-02383654/document). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
